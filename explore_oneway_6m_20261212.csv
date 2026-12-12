@@ -1,0 +1,937 @@
+rank,price,currency,origin,destination_code,destination_name,country_code,depart,stops,booking_link
+1,18,USD,SFO,LAX,"Los Angeles, United States",US,2027-01-19,0,https://www.aviasales.com/search/SFO1901LAX1?t=F918003820201800387540000092SFOLAX_5fbe2d5d6b4ecadd8759abfb18e695c1_1489&search_date=09122026&expected_price_uuid=01a25a72-46f4-8031-65ed-37aae4465771&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hay4dY3ZEDQ5InXj0aJjCA&expected_price_source=share&expected_price_currency=usd&expected_price=18&marker=741311
+2,19,USD,DFW,DEN,"Denver, United States",US,2027-02-03,0,https://www.aviasales.com/search/DFW0302DEN1?t=F918016539001801658400000135DFWDEN_88692ae7afa3242e23efa28aadb9a779_1566&search_date=10122026&expected_price_uuid=01a26158-3833-8040-25c9-a56e74a74fc9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ewtYr1qAKO3yFh7UcNPJsw&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+3,18,USD,DFW,ATL,"Atlanta, United States",US,2027-01-06,0,https://www.aviasales.com/search/DFW0601ATL1?t=F917992176001799229900000145DFWATL_c99e87e241df58557382e88d36ce4119_1490&search_date=08122026&expected_price_uuid=01a25685-9b0f-8040-a479-d1a54d114e30&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CsUUjYN1h5maMBKHTVniUw&expected_price_source=share&expected_price_currency=usd&expected_price=18&marker=741311
+4,19,USD,DFW,LAS,"Las Vegas, United States",US,2027-03-03,0,https://www.aviasales.com/search/DFW0303LAS1?t=F918040991401804103040000185DFWLAS_49477d94375e5fca189edb5999916d13_1577&search_date=12122026&expected_price_uuid=01a2689b-e2ee-8040-27b9-cd97d5c6b0d2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TE7c4YrJBUzhK8GHIOznCQ&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+5,19,USD,ATL,FLL,"Fort Lauderdale, United States",US,2027-01-09,0,https://www.aviasales.com/search/ATL0901FLL1?t=F917995273201799534640000122ATLFLL_2eb027ce10f3cb4711b2b2e3b9abe8a3_1573&search_date=11122026&expected_price_uuid=01a266f1-d96b-8040-28d4-c001950416e7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tTo_KiglRsV0xzlsbfogRg&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+6,19,USD,ATL,MIA,"Miami, United States",US,2027-02-09,0,https://www.aviasales.com/search/ATL0902MIA1?t=F918022068601802214240000123ATLMIA_cb9b60b988fe7fac1269abc19b329370_1598&search_date=09122026&expected_price_uuid=01a25a6b-362c-8030-a028-26d475e26b13&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sfAuNGZoqWZAq0tzGMrAbA&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+7,19,USD,ATL,ORL,"Orlando, United States",US,2027-01-09,0,https://www.aviasales.com/search/ATL0901ORL1?t=F917995323001799537760000091ATLMCO_17ddb1fffe2c8074edce1eb481c8496c_1573&search_date=11122026&expected_price_uuid=01a266f5-b77b-8040-65d4-195a9ef41d07&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YHQDVwoU9TpPtFp-p7heLA&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+8,19,USD,ATL,TPA,"Tampa, United States",US,2027-01-09,0,https://www.aviasales.com/search/ATL0901TPA1?t=F917995139401799519640000095ATLTPA_afadb0e796ff766181b525eb036d9606_1573&search_date=11122026&expected_price_uuid=01a266f2-2450-8040-2d41-4614ee11283c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j8ZViA1b77QD4Tj_5V4oLQ&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+9,19,USD,LAX,SFO,"San Francisco, United States",US,2027-02-03,0,https://www.aviasales.com/search/LAX0302SFO1?t=F918016612801801666680000090LAXSFO_54fb2bc04e883cf67c749aea9d763d02_1554&search_date=11122026&expected_price_uuid=01a263c1-3ac8-8030-ac61-4216a972a595&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eUAfHgwuF4vE7JrhNj2tSQ&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+10,19,USD,LAS,DFW,"Dallas, United States",US,2027-03-09,0,https://www.aviasales.com/search/LAS0903DFW1?t=F918045533401804569960000157LASDFW_9d1148ca170b8a18963156a0ea587b17_1577&search_date=12122026&expected_price_uuid=01a26962-e1e9-8030-2d22-5d78ff59f11c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dWAslkk4jEMuDZuMyU2HJQ&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+11,19,USD,ATL,HOU,"Houston, United States",US,2027-02-03,0,https://www.aviasales.com/search/ATL0302HOU1?t=F918016507801801656660000158ATLIAH_bb923d7af5043e9b1956c9a189a2417a_1575&search_date=11122026&expected_price_uuid=01a26779-7f64-8040-6301-d4ff49cb81df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G4qk1WI4lWwyN-1WKpthDQ&expected_price_source=share&expected_price_currency=usd&expected_price=19&marker=741311
+12,22,USD,SFO,SAN,"San Diego, United States",US,2027-01-26,0,https://www.aviasales.com/search/SFO2601SAN1?t=F918009877801800993840000101SFOSAN_f109d871d68e62d152662b8c7cfc25d7_1778&search_date=11122026&expected_price_uuid=01a2641f-a194-8030-67f7-1ecc183878d1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x7vMHjEkjU61GC3n_z_EZw&expected_price_source=share&expected_price_currency=usd&expected_price=22&marker=741311
+13,24,USD,LAS,ONT,"Ontario, United States",US,2026-12-31,0,https://www.aviasales.com/search/LAS3112ONT1?t=F917987004001798704300000065LASONT_27953549717e04e5895768447dcc0531_2001&search_date=06122026&expected_price_uuid=01a248a9-929b-8031-6adc-36b7907f0f45&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rRa4czsDMrCjmZVp5HLssw&expected_price_source=share&expected_price_currency=usd&expected_price=24&marker=741311
+14,24,USD,LAS,PHX,"Phoenix, United States",US,2026-12-29,0,https://www.aviasales.com/search/LAS2912PHX1?t=F917985373201798545420000075LASPHX_ef73fbf9fd83b5b7fca668fa9436b1df_1999&search_date=07122026&expected_price_uuid=01a252d4-93a9-8040-ae1e-7d9def4f5ed1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hcVbCQ5m8yKZ3t8QvbviBA&expected_price_source=share&expected_price_currency=usd&expected_price=24&marker=741311
+15,24,USD,ATL,WAS,"Washington, United States",US,2027-02-02,0,https://www.aviasales.com/search/ATL0202WAS1?t=F918016086001801615260000111ATLIAD_56ce0c6720b084d86cf24dc0bf6b1149_1963&search_date=10122026&expected_price_uuid=01a25ffe-5c42-8031-2b82-988ca629895f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kG2SvQ_6QfhOkXtv2SzDYg&expected_price_source=share&expected_price_currency=usd&expected_price=24&marker=741311
+16,28,USD,MIA,CLT,"Charlotte, United States",US,2027-01-22,0,https://www.aviasales.com/search/MIA2201CLT1?t=F918006334801800642000000142MIACLT_daa35771a82ede63eec94c838fecb844_2349&search_date=08122026&expected_price_uuid=01a255ba-70e7-8031-694d-e73649087c76&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CycEkQUTcb1Ouco4jbjRzA&expected_price_source=share&expected_price_currency=usd&expected_price=28&marker=741311
+17,28,USD,ATL,RDU,"Raleigh, United States",US,2027-01-17,0,https://www.aviasales.com/search/ATL1701RDU1?t=F918002262001800231420000087ATLRDU_3796452dbf4494679e12b2ac834f542d_2349&search_date=08122026&expected_price_uuid=01a255a6-c887-8031-25a1-35bb8b6f8254&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lhGxcs02wwzBSdQr31WNVg&expected_price_source=share&expected_price_currency=usd&expected_price=28&marker=741311
+18,31,USD,FLL,IND,"Indianapolis, United States",US,2026-12-31,0,https://www.aviasales.com/search/FLL3112IND1?t=F917987284801798738980000175FLLIND_58013d1cffe36a9ce6d3757d8c9da5ef_2563&search_date=11122026&expected_price_uuid=01a265a8-0108-8040-2cc9-51e8a99f4bac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o9w4Si5GLihWL8ZX0qXVqQ&expected_price_source=share&expected_price_currency=usd&expected_price=31&marker=741311
+20,32,USD,ATL,CLE,"Cleveland, United States",US,2027-01-11,0,https://www.aviasales.com/search/ATL1101CLE1?t=F917996878201799695080000121ATLCLE_78a87965bdcd38f51a80b1ddfa899771_2665&search_date=07122026&expected_price_uuid=01a25294-ea0f-8030-6abf-580dc40708cf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WjGYcvquPBZvRlKxIffpAw&expected_price_source=share&expected_price_currency=usd&expected_price=32&marker=741311
+21,32,USD,ORD,SJU,"San Juan, Puerto Rico",PR,2027-01-05,0,https://www.aviasales.com/search/ORD0501SJU1?t=F917991107401799134860000282ORDSJU_747b871a0002680572abbe2e67a5a127_2640&search_date=11122026&expected_price_uuid=01a2630f-8d09-8040-296c-a7666d83115b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7L1hZ2ouc6qv7mBClMpgdA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=32&marker=741311
+22,33,USD,MCO,NYC,"New York, United States",US,2027-01-12,0,https://www.aviasales.com/search/MCO1201NYC1?t=F917997781201799788500000173MCOEWR_d4cb27bd2a1676fd30564f6d21762d38_2692&search_date=11122026&expected_price_uuid=01a2670a-92fb-8040-27c9-02f23e9807c9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1_0%7CR0%7CTBC0&itinerary_key=xLtz-PsWoZTFHTzhBm3j0g&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=33&marker=741311
+23,33,USD,FLL,CMH,"Columbus, United States",US,2026-12-16,0,https://www.aviasales.com/search/FLL1612CMH1?t=F917974135801797423600000167FLLCMH_0b16a8658f10a4165d7760460c0679f0_2757&search_date=08122026&expected_price_uuid=01a2550b-a8ce-8040-a6cc-1d438ef39758&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=heRxzRonpg8enITRf7m4LA&expected_price_source=share&expected_price_currency=usd&expected_price=33&marker=741311
+24,34,USD,ATL,DTT,"Detroit, United States",US,2027-01-08,0,https://www.aviasales.com/search/ATL0801DTT1?t=F917993862001799393820000127ATLDTW_a8af08924e93242d2958b2af7bb5ff45_2791&search_date=09122026&expected_price_uuid=01a25bd0-3025-8040-2d5b-42bcfa317861&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CQej4_pc1Ohm_n2X1H2dsw&expected_price_source=share&expected_price_currency=usd&expected_price=34&marker=741311
+25,44,USD,DFW,MSP,"Minneapolis, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612MSP1?t=F917974080001797417600000160DFWMSP_05f05bc01ad9eb0aaa04e3d32ff94133_3649&search_date=10122026&expected_price_uuid=01a25eaf-c13c-8040-262b-081ae7fe2233&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4dUw8FFyd0AQxdwCCt51Lw&expected_price_source=share&expected_price_currency=usd&expected_price=44&marker=741311
+26,66,USD,CLT,PHL,"Philadelphia, United States",US,2026-12-15,0,https://www.aviasales.com/search/CLT1512PHL1?t=F917973648601797371460000110CLTPHL_fc9f6621e11249ecec4d8e7ea71e6f5a_5502&search_date=05122026&expected_price_uuid=01a24832-8e79-8031-2932-9ef6f80475a4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Oiwy-zfkYJeq0hnAEYBjAw&expected_price_source=share&expected_price_currency=usd&expected_price=66&marker=741311
+27,41,USD,ORD,UIN,"Quincy, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712UIN1?t=LF17975097001797514800000085ORDUIN_6ec2f5b0a033c46cfcdd5bd02968bab8_3414&search_date=07122026&expected_price_uuid=01a2520d-92e7-8030-20c1-b9e8fde21787&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f1nBWjN_rmes2bQXkXrKtg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=41&marker=741311
+28,42,USD,DFW,BNA,"Nashville, United States",US,2026-12-25,0,https://www.aviasales.com/search/DFW2512BNA1?t=F917982138001798220760000116DFWBNA_613505892129625e176bae7619e9a7e5_3444&search_date=11122026&expected_price_uuid=01a263c6-9707-8030-6c11-cbaa1c6ba931&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fDiOSHTF1vCPQ9mKHevSow&expected_price_source=share&expected_price_currency=usd&expected_price=42&marker=741311
+31,44,USD,TPA,HSV,"Huntsville, United States",US,2027-01-15,0,https://www.aviasales.com/search/TPA1501HSV1?t=MX17999994001800002580000113TPAHSV_4f02ca8c1f36bca261c0b73c72d8d37a_3664&search_date=07122026&expected_price_uuid=01a25231-606e-8040-274c-bd9bc4edc67b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GrBW6NLitt1KwH0r81ivBg&expected_price_source=share&expected_price_currency=usd&expected_price=44&marker=741311
+32,46,USD,SFO,SLC,"Salt Lake City, United States",US,2027-01-12,1,https://www.aviasales.com/search/SFO1201SLC1?t=F917997469801799770500000332SFOLASSLC_b0f92f6fef2c07cba344c1acc72c5bf5_3812&search_date=09122026&expected_price_uuid=01a259e9-d9a5-8031-274f-24f6ef7092d4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nsA1TlfhopD1EoUazEmGgA&expected_price_source=share&expected_price_currency=usd&expected_price=46&marker=741311
+33,47,USD,LAS,RNO,"Reno, United States",US,2027-04-01,0,https://www.aviasales.com/search/LAS0104RNO1?t=F918065937601806599160000090LASRNO_acfdea1eb9b748278db367dd496e3496_3849&search_date=09122026&expected_price_uuid=01a25b62-08fc-8040-a8ee-55fa91555e50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WlG1mCW7RtXSZdai1WXJKA&expected_price_source=share&expected_price_currency=usd&expected_price=47&marker=741311
+34,47,USD,TPA,EYW,"Key West, United States",US,2026-12-22,0,https://www.aviasales.com/search/TPA2212EYW1?t=MX17979340201797938460000074TPAEYW_56400e45059139fc1c69522c39dbec62_3900&search_date=12122026&expected_price_uuid=01a267c6-b704-8031-25eb-975e9ad9ca7e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_ff0rehrWYhrgoQBIv0RkA&expected_price_source=share&expected_price_currency=usd&expected_price=47&marker=741311
+35,48,USD,MCO,BOS,"Boston, United States",US,2027-01-12,0,https://www.aviasales.com/search/MCO1201BOS1?t=F917997343801799745720000189MCOBOS_a19ef34dd8c0cf3c233ec09259a85fef_3996&search_date=08122026&expected_price_uuid=01a253b7-1c2f-8040-a713-adda74a0ee2e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ru9VID84vbXDrA01AJUXWw&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=48&marker=741311
+36,48,USD,FLL,SWF,"Newburgh, United States",US,2027-02-11,0,https://www.aviasales.com/search/FLL1102SWF1?t=G418023262001802337420000187FLLSWF_7d650f183c38eac73bfaba1fa9f37d96_3963&search_date=05122026&expected_price_uuid=01a24727-70d9-8030-a873-1ed9f0a3a01e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5VcYi7YgqQPe2HSqAv61Ug&expected_price_source=share&expected_price_currency=usd&expected_price=48&marker=741311
+37,49,USD,FLL,GSP,"Greenville, United States",US,2027-01-15,0,https://www.aviasales.com/search/FLL1501GSP1?t=MX17999967001800004200000125FLLGSP_0ecf30e8f99632345bfa119e98ae0174_4042&search_date=11122026&expected_price_uuid=01a262ad-f7ad-8040-20fa-dcd2d4fa7d50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nEBAiZxDni8M2riSs-dKSA&expected_price_source=share&expected_price_currency=usd&expected_price=49&marker=741311
+38,47,USD,DFW,MSY,"New Orleans, United States",US,2027-01-16,1,https://www.aviasales.com/search/DFW1601MSY1?t=F918000882001800093660000091DFWMSY_7a45870a4f68b9e49efb84f42f26e297_3877&search_date=11122026&expected_price_uuid=01a263bd-1914-8030-621f-657607cf409a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CpUoOghI5tbraAKbiJAWMw&expected_price_source=share&expected_price_currency=usd&expected_price=47&marker=741311
+39,50,USD,FLL,YTO,"Toronto, Canada",CA,2026-12-16,0,https://www.aviasales.com/search/FLL1612YTO1?t=F817974224001797434400000200FLLYYZ_7b3f0f67677a0ca22075afd42a8b6ee8_4121&search_date=08122026&expected_price_uuid=01a2536c-f530-8040-ae1c-e0e6c21c31f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dIf0FpTNp6NC7Z2ZtgIEYg&expected_price_source=share&expected_price_currency=usd&expected_price=50&marker=741311
+40,50,USD,LAX,SAC,"Sacramento, United States",US,2027-01-06,0,https://www.aviasales.com/search/LAX0601SAC1?t=F917992232401799229660000107LAXSMF_1886a2bc8e9a2d56934000d6baee44d1_4110&search_date=10122026&expected_price_uuid=01a25e97-d7ef-8040-602c-9093eb05e079&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EoZr1zQSGFlHRVi5AQZmDw&expected_price_source=share&expected_price_currency=usd&expected_price=50&marker=741311
+41,51,USD,LAS,FAT,"Fresno, United States",US,2026-12-17,0,https://www.aviasales.com/search/LAS1712FAT1?t=G417975156401797520080000074LASFAT_80cd63180411388b17d5e274b8e09ec6_4234&search_date=07122026&expected_price_uuid=01a24ef9-77ff-8030-2e8b-1363ce484ff0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CVCfGwvCgbU2aE_HAaqtPw&expected_price_source=share&expected_price_currency=usd&expected_price=51&marker=741311
+42,53,USD,LAS,SMX,"Santa Maria, United States",US,2026-12-17,0,https://www.aviasales.com/search/LAS1712SMX1?t=G417975160001797520980000083LASSMX_46c2342954bd1a93a7b48b3ea488aa94_4402&search_date=07122026&expected_price_uuid=01a24ea6-a631-8030-a2fb-cc689b16b1a4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W_RGq5BvywA5wdS6yKTs9Q&expected_price_source=share&expected_price_currency=usd&expected_price=53&marker=741311
+43,54,USD,IAD,CVG,"Cincinnati, United States",US,2027-01-06,1,https://www.aviasales.com/search/IAD0601CVG1?t=F917992134001799352900002325IADATLCVG_6f284c2e74ae2ed3511372070442694c_4477&search_date=09122026&expected_price_uuid=01a25b8e-1e1c-8030-a024-f68c2c53b005&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BOmn5l_jZF7attrG-jUr7Q&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=54&marker=741311
+44,55,USD,DTW,FMY,"Fort Myers, United States",US,2027-01-10,0,https://www.aviasales.com/search/DTW1001FMY1?t=F917996002801799611140000181DTWRSW_33e3b4abd98a7fa1849c07b65d6bce8b_4585&search_date=05122026&expected_price_uuid=01a246f0-bc2f-8040-6015-aeec5e1464bc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nZ6wGSzCPSDOttcCzb_yMQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=55&marker=741311
+46,57,USD,BOS,MSS,"Massena, United States",US,2027-02-09,0,https://www.aviasales.com/search/BOS0902MSS1?t=4B18021690001802173800000080BOSMSS_54d64b7b7f1af9624d4aba84c0292d4f_4686&search_date=08122026&expected_price_uuid=01a2573f-5114-8040-2902-f066ffc08a45&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=X8zPg8OAMtkFNmQcVtO0kg&expected_price_source=share&expected_price_currency=usd&expected_price=57&marker=741311
+47,59,USD,RDU,PNS,"Pensacola, United States",US,2026-12-16,0,https://www.aviasales.com/search/RDU1612PNS1?t=MX17974108801797414600000122RDUPNS_2957c42ab9d6a596451fb4af96567f4a_4893&search_date=06122026&expected_price_uuid=01a24b35-4800-8030-e460-9f5cdc3cb71f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wr5CNhMVUPlvsktT90F_Gg&expected_price_source=share&expected_price_currency=usd&expected_price=59&marker=741311
+48,60,USD,MCO,CHS,"Charleston, United States",US,2026-12-17,0,https://www.aviasales.com/search/MCO1712CHS1?t=MX17974914001797496680000088MCOCHS_f3f9ce571a19ed40fb376d247f829bc3_4990&search_date=07122026&expected_price_uuid=01a24fce-4a3b-8031-66ad-19c5aa6c8281&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=93ihWs3c9tIzqhp1YH1pCA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=60&marker=741311
+49,60,USD,BOS,GDL,"Guadalajara, Mexico",MX,2027-01-28,0,https://www.aviasales.com/search/BOS2801GDL1?t=Y418011220001801141020000377BOSGDL_69c351cf66fbb8fffa312c0f590cb60a_5002&search_date=05122026&expected_price_uuid=01a2467d-c834-8040-622b-4a34b28f0db9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_9W42TLMAdO5lethNypzYg&expected_price_source=share&expected_price_currency=usd&expected_price=60&marker=741311
+51,62,USD,MCO,QRO,"Queretaro, Mexico",MX,2027-01-15,0,https://www.aviasales.com/search/MCO1501QRO1?t=Y418000211801800030420000214MCOQRO_64ae560443ecd78c5dcd4213bb158cb5_5104&search_date=08122026&expected_price_uuid=01a2567a-b83f-8040-64ed-db8de76f9cab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1GUDGyEQvQ1wHUetMcdZwA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=62&marker=741311
+52,63,USD,RDU,PBI,"West Palm Beach, United States",US,2027-01-13,0,https://www.aviasales.com/search/RDU1301PBI1?t=MX17998572601799865060000130RDUDJT_83da26d1eeed1dc5b80a097428c51d69_5230&search_date=07122026&expected_price_uuid=01a24e6d-989e-8040-a7fa-a6f4b642a153&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zJZv2A5Gr-hiPzPubneI-Q&expected_price_source=share&expected_price_currency=usd&expected_price=63&marker=741311
+53,63,USD,PHX,IDA,"Idaho Falls, United States",US,2026-12-15,0,https://www.aviasales.com/search/PHX1512IDA1?t=G417973346201797342300000128AZAIDA_c3668f535f711d32e49c975026dc6547_5252&search_date=05122026&expected_price_uuid=01a24722-4829-8030-258d-d75330875126&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cTLDF88bVvRuYQEeJ1LoZw&expected_price_source=share&expected_price_currency=usd&expected_price=63&marker=741311
+54,64,USD,TPA,SDF,"Louisville, United States",US,2027-01-07,0,https://www.aviasales.com/search/TPA0701SDF1?t=MX17993456401799353740000135TPASDF_a07c03265a900c7056f3ffafd261696f_5335&search_date=06122026&expected_price_uuid=01a24972-1f90-8040-2f0c-4f23405532a0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wWDpDFf3ALX9GsR1MgPL7Q&expected_price_source=share&expected_price_currency=usd&expected_price=64&marker=741311
+55,65,USD,FLL,MYR,"Myrtle Beach, United States",US,2026-12-18,0,https://www.aviasales.com/search/FLL1812MYR1?t=MX17975739001797580980000118FLLMYR_d8138194dd9b1fbc54a38f93a0bbf207_5417&search_date=08122026&expected_price_uuid=01a25605-7a7d-8030-eef8-b7d2a862a81b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VQtqrsuZwkvaqXqzH1Zsmg&expected_price_source=share&expected_price_currency=usd&expected_price=65&marker=741311
+56,65,USD,LAS,MCE,"Merced, United States",US,2026-12-18,0,https://www.aviasales.com/search/LAS1812MCE1?t=LF17976114001797617100000095LASMCE_674b5546945a36ac9740ffefed1926bb_5406&search_date=08122026&expected_price_uuid=01a254fd-89de-8030-e5d6-f4965491f71e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XdJrngrYNJziH10QFAdlGA&expected_price_source=share&expected_price_currency=usd&expected_price=65&marker=741311
+58,67,USD,MCO,TYS,"Knoxville, United States",US,2026-12-26,0,https://www.aviasales.com/search/MCO2612TYS1?t=G417983181401798324560000107MCOTYS_45feb13b5c69ec9412154c5c46f73efb_5557&search_date=06122026&expected_price_uuid=01a24c82-970b-8040-674f-54e7fa1aea4f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IkF_FN6d_BUfl0Tr03iiqA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=67&marker=741311
+59,67,USD,LAS,MRY,"Monterey, United States",US,2026-12-18,0,https://www.aviasales.com/search/LAS1812MRY1?t=G417976192001797624600000090LASMRY_c9683c090765dbd2835c582c9dff89e6_5578&search_date=08122026&expected_price_uuid=01a2535d-0adb-8030-a8ec-668232b76385&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ImCVz3obn6t0ZBDaMnFsQ&expected_price_source=share&expected_price_currency=usd&expected_price=67&marker=741311
+60,67,USD,ORD,IRK,"Kirksville, United States",US,2027-01-09,0,https://www.aviasales.com/search/ORD0901IRK1?t=LF17995065001799511900000090ORDIRK_67bdd3654f86902b94477a40d3ef701f_5555&search_date=10122026&expected_price_uuid=01a2624b-eb8c-8031-6615-d7838148183e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v1HriC-fQW5Vp1_bUhtCCw&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=67&marker=741311
+61,68,USD,BOS,RUT,"Rutland, United States",US,2026-12-22,0,https://www.aviasales.com/search/BOS2212RUT1?t=9K17979460201797951060000084BOSRUT_086eea5fc27417445abced99b35ddda5_5643&search_date=12122026&expected_price_uuid=01a268ff-ab75-8030-e7c1-d773578ad68c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aQUMmbX9egvoexeK1zz6cw&expected_price_source=share&expected_price_currency=usd&expected_price=68&marker=741311
+62,70,USD,TPA,MEM,"Memphis, United States",US,2027-01-10,0,https://www.aviasales.com/search/TPA1001MEM1?t=G417996058601799610000000129PIEMEM_debdf7d9fa0b79512f5185cb27b9cd4d_5774&search_date=10122026&expected_price_uuid=01a261c9-2b4d-8040-a0e7-9a98c2e0b964&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oNLfmwOEMvedd6LiqZujIQ&expected_price_source=share&expected_price_currency=usd&expected_price=70&marker=741311
+63,71,USD,ORD,STL,"St Louis, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612STL1?t=AA17974607401797465720000083ORDSTL_09868fac1059f33f74b1ff9aa86eac69_5888&search_date=06122026&expected_price_uuid=01a24bbd-b0f2-8030-6e72-6748dcf61719&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oDr2CTZFZVqt7EPzvdYobQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=71&marker=741311
+64,70,USD,TPA,BGR,"Bangor, United States",US,2027-03-03,0,https://www.aviasales.com/search/TPA0303BGR1?t=MX18040539001804066020000202TPABGR_b0b89772f5d999f3aaaf2ccb6c83acfb_5843&search_date=11122026&expected_price_uuid=01a26774-f313-8030-664f-72b83ef0cccc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SdWw3AvHp4NhfeJNQ4mXpA&expected_price_source=share&expected_price_currency=usd&expected_price=70&marker=741311
+65,72,USD,MCO,AVL,"Asheville, United States",US,2026-12-17,0,https://www.aviasales.com/search/MCO1712AVL1?t=G417975167801797522960000103MCOAVL_a01eaf074e0232e7285ddc0171f6420e_5980&search_date=07122026&expected_price_uuid=01a24f17-13b5-8031-6084-05357cdd8897&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N7azXe7itsSQ2bJWV7lpXA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=741311
+66,72,USD,PHX,YVR,"Vancouver, Canada",CA,2026-12-13,0,https://www.aviasales.com/search/PHX1312YVR1?t=PD17971944001797206340000199PHXYVR_f2cf5c6baf4090cfb074cc39791ab319_5987&search_date=07122026&expected_price_uuid=01a24fa2-aec4-8040-6844-fba8e0267cfd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bb1nsQUbNxQp8Jt7lv31lw&expected_price_source=share&expected_price_currency=usd&expected_price=72&marker=741311
+67,73,USD,SEA,YYC,"Calgary, Canada",CA,2026-12-16,0,https://www.aviasales.com/search/SEA1612YYC1?t=AS17974434601797456840000103SEAYYC_f20d3257667349f586431b7670e059a2_6008&search_date=09122026&expected_price_uuid=01a25b9d-32d7-8040-6e51-6833cee16db9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g3j5JzilltLnpFnUp9vtrg&expected_price_source=share&expected_price_currency=usd&expected_price=73&marker=741311
+68,73,USD,FLL,PBG,"Plattsburgh, United States",US,2026-12-18,0,https://www.aviasales.com/search/FLL1812PBG1?t=G417975997001797612000000205FLLPBG_dab681044a85b1bb1b69baec2e2daff1_6107&search_date=08122026&expected_price_uuid=01a254cf-826e-8030-2784-f2210e6e019f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y7F6mvbo-Qy9ZeWv1BXzRA&expected_price_source=share&expected_price_currency=usd&expected_price=73&marker=741311
+69,74,USD,PHX,EUG,"Eugene, United States",US,2027-01-08,0,https://www.aviasales.com/search/PHX0801EUG1?t=G417994195601799425920000166AZAEUG_6bbdb2720773c72575a35ceed763b42b_6074&search_date=09122026&expected_price_uuid=01a25cb8-213f-8040-64af-788ba1495e9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lgdl472LHpYZTMB8TvXM6w&expected_price_source=share&expected_price_currency=usd&expected_price=74&marker=741311
+70,74,USD,FLL,FYV,"Fayetteville, United States",US,2027-01-07,0,https://www.aviasales.com/search/FLL0701FYV1?t=G417993394001799347140000189FLLXNA_eb60133a2ab206d3d4d1505b2e7fe367_6141&search_date=12122026&expected_price_uuid=01a2685c-c638-8030-21b7-f7fe524c71b0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SKK1utclQFxcoCS9E5zzbw&expected_price_source=share&expected_price_currency=usd&expected_price=74&marker=741311
+71,145,USD,DFW,BTR,"Baton Rouge, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512BTR1?t=AA17973703801797375660000088DFWBTR_1134effb7ba43d0bb3a16cfbbe9fa3e3_12087&search_date=05122026&expected_price_uuid=01a2481a-6d55-8030-aa19-d39b9753359a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iwo-c6lo6UUmmnhJNU0yRg&expected_price_source=share&expected_price_currency=usd&expected_price=145&marker=741311
+72,75,USD,DFW,ELD,"El Dorado, United States",US,2026-12-21,0,https://www.aviasales.com/search/DFW2112ELD1?t=LF17978502001797855000000080DFWELD_c074b855bbb2f40ad91819b30a5e38a3_6204&search_date=11122026&expected_price_uuid=01a26772-bee4-8030-2c6c-e3ccef548ac6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Oq4_CIxxw4OyUBMGBwtTfA&expected_price_source=share&expected_price_currency=usd&expected_price=75&marker=741311
+73,144,USD,ORD,GSO,"Greensboro, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612GSO1?t=AA17974485001797459540000124ORDGSO_49ec0d8b15c777c8159fc31697cfb8cc_11877&search_date=11122026&expected_price_uuid=01a2645a-466b-8031-6279-67650a2baace&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5vvWL_IBzI5rGiyfnaSFyw&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=144&marker=741311
+74,135,USD,DCA,ORF,"Norfolk, United States",US,2026-12-15,0,https://www.aviasales.com/search/DCA1512ORF1?t=B617973474001797368340000349DCAFLLORF_216b3f9926ad5a5d97a7987858275e2b_11254&search_date=05122026&expected_price_uuid=01a2474f-06af-8031-67aa-75690efdf3d7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AjDSmy6AXYPKjv2lILXgRg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=741311
+75,143,USD,ORD,DSM,"Des Moines, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612DSM1?t=AA17974615801797467580000100ORDDSM_72a5e9e40176fd9966c1011ca2fc6e72_11794&search_date=10122026&expected_price_uuid=01a261ac-0ce8-8040-2961-eadbbd9979ce&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_0-zfiopgESsHjhtaO5phQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=143&marker=741311
+76,87,USD,ORD,CMI,"Champaign, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612CMI1?t=AA17974160401797420480000074ORDCMI_3c946effa7aae969a631b0545d1c39ab_7215&search_date=06122026&expected_price_uuid=01a24c2a-c5f8-8031-2af9-6edaa72feb57&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FIKLYMmgaHliSkWtH9jU-A&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+77,76,USD,DFW,AUS,"Austin, United States",US,2027-03-09,0,https://www.aviasales.com/search/DFW0903AUS1?t=WN18045975001804601400000065DALAUS_3cf410540bc141430e30cddbd7eef4d3_6328&search_date=07122026&expected_price_uuid=01a2527b-a35b-8040-2fdb-fa10471f5522&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Im1aPuWyUdT8fDfuFUx7A&expected_price_source=share&expected_price_currency=usd&expected_price=76&marker=741311
+78,77,USD,SFO,PDX,"Portland, United States",US,2027-02-10,0,https://www.aviasales.com/search/SJC1002PDX1?t=AS18022450801802251620000109SJCPDX_4783eeff40e2a20d0299ee1e46f043fb_6428&search_date=07122026&expected_price_uuid=01a24f2c-464f-8040-6691-78782746e06a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hNzZATsk2EkGA-DAg5flpA&expected_price_source=share&expected_price_currency=usd&expected_price=77&marker=741311
+79,77,USD,SFO,SEA,"Seattle, United States",US,2027-01-07,0,https://www.aviasales.com/search/SJC0701SEA1?t=AS17993052601799313360000135SJCSEA_e34c3998bb976bbdc3b7999b418302c7_6377&search_date=05122026&expected_price_uuid=01a24684-6fd6-8030-6c72-91f97810c6f7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LKnLTEpXZj4-IlNy8HX69g&expected_price_source=share&expected_price_currency=usd&expected_price=77&marker=741311
+80,77,USD,LAX,TUS,"Tucson, United States",US,2027-02-02,0,https://www.aviasales.com/search/LAX0202TUS1?t=WN18015693001801578300000090LAXTUS_da67fd2f43385a0080087ae72b71e08e_6410&search_date=08122026&expected_price_uuid=01a25541-2040-8031-6661-c796f16981c1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K_JFNux2oVH8-G0mIXKN-Q&expected_price_source=share&expected_price_currency=usd&expected_price=77&marker=741311
+82,79,USD,DFW,OKC,"Oklahoma City, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512OKC1?t=AA17973473401797351120000063DFWOKC_39a778d4cae7eee2b0eac9f898a3ebbb_6586&search_date=05122026&expected_price_uuid=01a245e8-5c0b-8031-6576-c0bcfa04c051&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fmNiaGaqY4oTiDAYsplyAw&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+83,79,USD,DFW,TUL,"Tulsa, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612TUL1?t=AA17974183201797422520000070DFWTUL_da7f7d112d0d64841cc6955fb5cdc1ea_6586&search_date=06122026&expected_price_uuid=01a24915-12c5-8030-a312-779fe7575f06&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xvU8Wbbt3R-7drFrZ9IOlw&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+84,79,USD,PHX,ELP,"El Paso, United States",US,2026-12-16,0,https://www.aviasales.com/search/PHX1612ELP1?t=AA17974148401797419640000080PHXELP_e3624f5ec827d4e3b5f2f68bab29abf2_6552&search_date=06122026&expected_price_uuid=01a24a92-6d44-8031-60e4-7531226937f5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ou56kbF9N3yqXbdMCjyTRw&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+85,79,USD,PHX,PSP,"Palm Springs, United States",US,2026-12-17,0,https://www.aviasales.com/search/PHX1712PSP1?t=AA17974962601797497580000082PHXPSP_0f81ac867eee78008f8ef2b5b2677ab6_6559&search_date=07122026&expected_price_uuid=01a24df3-1938-8030-a720-c903a0b8d62b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LYDtYzjTgZhoPbUoPafFJw&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+86,79,USD,ORD,FAR,"Fargo, United States",US,2026-12-15,0,https://www.aviasales.com/search/ORD1512FAR1?t=AA17973666001797374460000131ORDFAR_25032061a0de46461879d84d8e891275_6586&search_date=05122026&expected_price_uuid=01a245e4-71d7-8030-6acb-0a7511d2b8d9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PCPtlkwzLps07hUGs5Xamg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+87,79,USD,MIA,SAV,"Savannah, United States",US,2026-12-17,0,https://www.aviasales.com/search/MIA1712SAV1?t=AA17974997401797506520000113MIASAV_3178c44d9b4acc31250756c64b47d5ec_6556&search_date=07122026&expected_price_uuid=01a24e26-06b2-8030-e17b-dec8e55be849&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SKJDMw1f4pHo3R9BaIxb0A&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+88,79,USD,DCA,PVD,"Providence, United States",US,2026-12-17,0,https://www.aviasales.com/search/DCA1712PVD1?t=AA17975406601797545880000087DCAPVD_3aa1b80bfac855abe7a66415166c72d1_6559&search_date=07122026&expected_price_uuid=01a24ef9-8bc6-8030-ef85-2d694861aa42&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a3EgWIYzqhE2nph2UcyfVg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+89,79,USD,ORD,PIA,"Peoria, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612PIA1?t=AA17974620001797466500000075ORDPIA_6b5b260c961f0863285f287c0e4be731_6552&search_date=06122026&expected_price_uuid=01a24b68-1321-8030-a03c-618258d2b587&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7auBF6bXpGZZ6LIBbkZNUg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+90,79,USD,DCA,CAE,"Columbia, United States",US,2026-12-16,0,https://www.aviasales.com/search/DCA1612CAE1?t=AA17974084801797416040000126DCACAE_8d814f92bd596bcd7c8d29feb0ab76ef_6586&search_date=06122026&expected_price_uuid=01a249d3-80a8-8030-eb4e-8f397bc99973&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ffQ9efeRxTvkYY70ZSAvtQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+91,79,USD,DCA,MSN,"Madison, United States",US,2026-12-15,0,https://www.aviasales.com/search/DCA1512MSN1?t=AA17973683401797374040000155DCAMSN_111906066f909d2bec0d611cb00298ac_6586&search_date=05122026&expected_price_uuid=01a24650-2dba-8030-ec43-68da4fdb7006&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F1ZqUkv_gY_29FOrkD069A&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+92,79,USD,CLT,TLH,"Tallahassee, United States",US,2026-12-17,0,https://www.aviasales.com/search/CLT1712TLH1?t=AA17975289001797535140000104CLTTLH_14725418adf047a705983fe520577f5f_6561&search_date=07122026&expected_price_uuid=01a24e8e-e140-8031-2c53-10f768a2f1de&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NxtgNrFDF1yWtvWLkNBu9A&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+93,79,USD,ORD,FSD,"Sioux Falls, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712FSD1?t=AA17975475001797554760000121ORDFSD_bc7a8e86df0e831522d20adfda1f07c3_6559&search_date=07122026&expected_price_uuid=01a24df4-c1af-8031-2a1b-d50c33779f89&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vDLOTVqma_Z4JJKv4As8BQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+94,79,USD,CLT,GNV,"Gainesville, United States",US,2026-12-16,0,https://www.aviasales.com/search/CLT1612GNV1?t=AA17974514401797457740000105CLTGNV_60927e4cf4f11a4d0fefa8c69561005b_6552&search_date=06122026&expected_price_uuid=01a24afe-b5c0-8030-e7f3-03df186baaec&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qOKtzv5bY0Y36sLsmvon7w&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+95,79,USD,MIA,NAS,"Nassau, Bahamas",BS,2027-03-28,0,https://www.aviasales.com/search/MIA2803NAS1?t=UP18062631001806266700000060MIANAS_808bbe2e3cd4bf5e6cb62e16ead0cb15_6600&search_date=07122026&expected_price_uuid=01a25071-3f49-8030-2300-4ce0f7b50010&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2i8WM2ZFtcdkdVTMPopFLg&expected_price_source=share&expected_price_currency=usd&expected_price=79&marker=741311
+98,109,USD,JFK,PIT,"Pittsburgh, United States",US,2026-12-15,0,https://www.aviasales.com/search/JFK1512PIT1?t=B617973729001797378960000101JFKPIT_204d8579c052243af45f1f42d5421f20_9086&search_date=05122026&expected_price_uuid=01a247c1-70a0-8030-a98c-188d92e4eac4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fl_jcsjXO76LMJFH54BGlw&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=109&marker=741311
+99,82,USD,ORD,MHK,"Manhattan, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612MHK1?t=AA17974584001797466020000127ORDMHK_d8a9892b2df22953191d65cec941e0be_6801&search_date=06122026&expected_price_uuid=01a24cc1-0def-8030-6191-e017686288ab&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s8Bqh4QInOqdNTb52wICTA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=82&marker=741311
+100,83,USD,BOS,AUG,"Augusta, United States",US,2026-12-17,0,https://www.aviasales.com/search/BOS1712AUG1?t=9K17974993801797504060000078BOSAUG_045486e0b80dd7730cc761988b54ba7f_6876&search_date=07122026&expected_price_uuid=01a2508a-aa46-8030-2d70-1230e08195c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VmZTWU3HQGADcydwL4HlNQ&expected_price_source=share&expected_price_currency=usd&expected_price=83&marker=741311
+101,83,USD,BOS,RKD,"Rockland, United States",US,2026-12-15,0,https://www.aviasales.com/search/BOS1512RKD1?t=9K17973280801797332760000078BOSRKD_c0f3dfbd2866eacc94d4cfed31121d99_6896&search_date=05122026&expected_price_uuid=01a245ed-f4f7-8031-6d42-4c62b53c691c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vmGE0VIlBzHdmxuFWUZ6kg&expected_price_source=share&expected_price_currency=usd&expected_price=83&marker=741311
+102,86,USD,BNA,TUP,"Tupelo, United States",US,2026-12-21,0,https://www.aviasales.com/search/BNA2112TUP1?t=LF17978511001797855000000065BNATUP_8466abcd4a3352f0625623ea71a76fb3_7131&search_date=11122026&expected_price_uuid=01a26745-785c-8030-2158-84a5952348dd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cgPqAdoNkr9dms_6vw2u4A&expected_price_source=share&expected_price_currency=usd&expected_price=86&marker=741311
+103,87,USD,DFW,ABQ,"Albuquerque, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612ABQ1?t=AA17974437601797446940000113DFWABQ_ff3c2c5f86461109d140d25437f9e05b_7215&search_date=06122026&expected_price_uuid=01a24c4b-4529-8030-ea65-cc6149a1dcc9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IkyHigWptBh8mwHmoJ4n9Q&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+104,87,USD,DFW,SAT,"San Antonio, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612SAT1?t=AA17974054801797409800000072DFWSAT_4ce7e18925553a5f5dcfd19273c8666a_7215&search_date=06122026&expected_price_uuid=01a24c16-793e-8030-a8e7-adb03487917e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3DYqQRLVVBEP8DmHG52GrA&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+105,87,USD,DFW,MEX,"Mexico City, Mexico",MX,2027-01-29,0,https://www.aviasales.com/search/DFW2901MEX1?t=Y418012531001801262700000160DFWMEX_e6cab99a73b7a7e83cb9a09435486519_7225&search_date=07122026&expected_price_uuid=01a24f1f-23c5-8040-a3ca-3512863109e1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=687IkV3ZLA1dTLilstjDvA&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+106,87,USD,DCA,CHA,"Chattanooga, United States",US,2026-12-16,0,https://www.aviasales.com/search/DCA1612CHA1?t=AA17974547401797462360000127DCACHA_73781e50b2a5c63506c2496df19b25ab_7221&search_date=06122026&expected_price_uuid=01a24d81-3fed-8031-6c55-00f63bc12e30&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JCR0w0pyDd9V-m8uPVVW_A&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+107,87,USD,ORD,LEX,"Lexington, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612LEX1?t=AA17974557001797465060000096ORDLEX_141fa4dff58fdac9339086f24db2604e_7221&search_date=06122026&expected_price_uuid=01a24d33-4879-8030-e4fb-a00be28bedcc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z-cJN6r312Js9-UA38-sRQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+108,87,USD,ORD,ICT,"Wichita, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612ICT1?t=AA17974134001797421920000142ORDICT_8bd379507c45f5d9a0eeeabd1774282c_7221&search_date=06122026&expected_price_uuid=01a24db1-08ae-8030-23a1-dfcee7c858cf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-tIiqmlQg7QlftJ3QNaa7w&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+109,87,USD,BOS,BUF,"Buffalo, United States",US,2026-12-16,0,https://www.aviasales.com/search/BOS1612BUF1?t=AA17974560601797462660000110BOSBUF_f7b1f302aaff93eb72003954fa176bd1_7221&search_date=06122026&expected_price_uuid=01a24d70-c424-8030-e2c5-cc43a5c7dd4a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8ZMcLXwxa2K_wV5rvCGakg&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+110,87,USD,ORD,COU,"Columbia, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612COU1?t=AA17974534801797459420000099ORDCOU_916db137a0289323aeafe8a91c1be340_7215&search_date=06122026&expected_price_uuid=01a24c19-23eb-8030-2629-c0253ec8707e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KQ35crvqGGKvkgKcUrUJ-A&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+111,87,USD,CLT,ABE,"Allentown, United States",US,2026-12-16,0,https://www.aviasales.com/search/CLT1612ABE1?t=AA17974569001797463500000110CLTABE_3e6fa5c3d00672135b799c4aa5bd95d4_7215&search_date=06122026&expected_price_uuid=01a24be4-6312-8030-eb38-84228318aad2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SkmMIMri9CSYa9srWN1Skw&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+112,87,USD,ORD,ROC,"Rochester, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612ROC1?t=AA17974413001797451860000116ORDROC_652babf3c1877fd41f23383387b3f19c_7227&search_date=06122026&expected_price_uuid=01a24cde-e47e-8030-616a-f23c748d3d13&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rObSQBG1Zo2EdIzDtkP_vA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+113,87,USD,ORD,RST,"Rochester, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612RST1?t=AA17974584001797464340000099ORDRST_bf5f23d6ca3053087b251c51882c6e9f_7215&search_date=06122026&expected_price_uuid=01a24c9e-8a66-8030-ad72-512c651a7949&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_Hm-IXvwXLl5yrRg0mTthA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=87&marker=741311
+114,93,USD,AUS,MKC,"Kansas City, United States",US,2027-01-20,0,https://www.aviasales.com/search/AUS2001MKC1?t=WN18004614001800468900000125AUSMCI_e0e72302d6363a178c059e654335ee2f_7717&search_date=11122026&expected_price_uuid=01a2677e-3a52-8030-a9b8-877defda513b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_Ta2S-7zL5ahMjhPlGvxMw&expected_price_source=share&expected_price_currency=usd&expected_price=93&marker=741311
+115,96,USD,ORD,BRL,"Burlington, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712BRL1?t=LF17975100001797515100000085ORDBRL_6d1c4ec1a9737686e63c946e462422ef_7943&search_date=07122026&expected_price_uuid=01a250d8-e669-8030-62b5-1576973b6b3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8usAWT7xKoIaeKPuDd8dEA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=96&marker=741311
+116,95,USD,PHX,BIS,"Bismarck, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHX1812BIS1?t=G417976105601797624060000165AZABIS_69ed0ecc87ac6b29ec58e84eab9d98b1_7862&search_date=08122026&expected_price_uuid=01a256f6-ace1-8030-2578-3bbafbe51b9e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Mb2sdqoQeoF_h_eF1FFC9w&expected_price_source=share&expected_price_currency=usd&expected_price=95&marker=741311
+117,96,USD,LAS,PGA,"Page, United States",US,2026-12-20,0,https://www.aviasales.com/search/LAS2012PGA1?t=LF17977842001797791700000065LASPGA_9c56e92db0320272da5b389bb10abedb_7924&search_date=10122026&expected_price_uuid=01a25fee-1988-8031-6054-ee3fdb433105&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tvRraewy5igkJ4GfAdLPkg&expected_price_source=share&expected_price_currency=usd&expected_price=96&marker=741311
+118,97,USD,JFK,SXM,"Sint Maarten, Sint Maarten",SX,2027-01-01,1,https://www.aviasales.com/search/JFK0101SXM1?t=AA17988372001798895100000905JFKMIASXM_0736f80cd33ab63f53981b9c5983cc1d_8039&search_date=11122026&expected_price_uuid=01a26359-a80e-8040-a245-23d83e623472&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GmJh1epeGEQKB2oxJLxumA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=97&marker=741311
+119,98,USD,MCO,ALB,"Albany, United States",US,2027-01-07,1,https://www.aviasales.com/search/MCO0701ALB1?t=AA17993052001799322480000288MCOPHLALB_e943fa731b0a3848b47ee9275844155a_8006&search_date=09122026&expected_price_uuid=01a25c23-ea43-8040-690f-a4a26e722b83&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZKmn2S-ly6a6ZqvVLA17wQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=98&marker=741311
+120,100,USD,BOS,SLK,"Saranac Lake, United States",US,2026-12-15,0,https://www.aviasales.com/search/BOS1512SLK1?t=9K17973277201797334020000105BOSSLK_2231edb214978593b6043401f84c4566_8331&search_date=07122026&expected_price_uuid=01a2506b-943d-8030-2d34-2d279ef9acec&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3LQNVa-dLdobus8bKMSiww&expected_price_source=share&expected_price_currency=usd&expected_price=100&marker=741311
+121,101,USD,DFW,JAN,"Jackson, United States",US,2026-12-24,0,https://www.aviasales.com/search/DFW2412JAN1?t=AA17981242201798129560000089DFWJAN_f94d13c748af7ad4091810f49a396b31_8382&search_date=09122026&expected_price_uuid=01a25941-5061-8040-2592-71185533599b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tAoAFKe3eY15pNBI0IpFEQ&expected_price_source=share&expected_price_currency=usd&expected_price=101&marker=741311
+122,224,USD,ORD,SYR,"Syracuse, United States",US,2026-12-19,0,https://www.aviasales.com/search/ORD1912SYR1?t=F917977024201797788580001376ORDMCOSYR_9d20b8ad3129872e8a34570f2111a023_18525&search_date=09122026&expected_price_uuid=01a25979-e05a-8030-ae86-5a6296fa0af4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ooeSEavQ086FV-58iVjwsw&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=224&marker=741311
+123,102,USD,MCO,LAN,"Lansing, United States",US,2026-12-19,0,https://www.aviasales.com/search/MCO1912LAN1?t=MX17976600001797670620000177MCOLAN_f5fe15a2eeccfe8519d2dbb4b7edf4cd_8431&search_date=07122026&expected_price_uuid=01a24e0f-e5ae-8040-290c-0f9a97d392d3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9TlcICOh1GVCtMm2A5CNIg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=102&marker=741311
+124,102,USD,MSP,YQR,"Regina, Canada",CA,2027-01-11,1,https://www.aviasales.com/search/MSP1101YQR1?t=WS17996721001799701500000490MSPYEGYQR_5f430d04e8e55d35d3585b0d120d33b3_8372&search_date=09122026&expected_price_uuid=01a25cd6-fd82-8040-2051-d07e4812f7cb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=swz9L4ra3GY-SxGJ8If9jg&expected_price_source=share&expected_price_currency=usd&expected_price=102&marker=741311
+125,103,USD,IAD,CAK,"Akron, United States",US,2026-12-15,1,https://www.aviasales.com/search/IAD1512CAK1?t=MX17973488401797424620001263IADFLLCAK_a600d5fb5f08a2559221b070e0591bd7_8586&search_date=05122026&expected_price_uuid=01a24744-dad5-8031-2a26-5ea9e18004ec&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xURt_YN9t-T4Fqjlu8mfwQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=103&marker=741311
+126,104,USD,CLT,LYH,"Lynchburg, United States",US,2026-12-22,0,https://www.aviasales.com/search/CLT2212LYH1?t=AA17979315001797936360000081CLTLYH_5db2a2dc864aca413f00ca009bec3e68_8630&search_date=12122026&expected_price_uuid=01a26889-626d-8031-2352-454f205ec972&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KzQNyT0Kg4l6jCwYZC7IIA&expected_price_source=share&expected_price_currency=usd&expected_price=104&marker=741311
+127,105,USD,SFO,ACV,"Arcata, United States",US,2027-04-05,1,https://www.aviasales.com/search/SFO0504ACV1?t=MX18069390001807098720002662SFOLASACV_1e14dc2c2d72d402c2e99c9dc1883e83_8634&search_date=09122026&expected_price_uuid=01a25b66-2695-8040-29f3-5dcff038b913&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j1uS_mENIg28u6UKbuJczw&expected_price_source=share&expected_price_currency=usd&expected_price=105&marker=741311
+128,105,USD,PHL,SCE,"State College, United States",US,2026-12-20,0,https://www.aviasales.com/search/PHL2012SCE1?t=AA17977720801797776400000072PHLSCE_e6cd3e8c44ab5a48fda84742aa940538_8631&search_date=10122026&expected_price_uuid=01a25e7f-1ca8-8031-6382-82faee843d5d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ybIopzXtUGHqix8iK6D14A&expected_price_source=share&expected_price_currency=usd&expected_price=105&marker=741311
+129,109,USD,DFW,HOT,"Hot Springs, United States",US,2026-12-14,0,https://www.aviasales.com/search/DFW1412HOT1?t=9X17972613001797267300000100DFWHOT_0a6203590ac4f0f0be4afc0789fab2cc_8972&search_date=10122026&expected_price_uuid=01a25e4f-e991-8040-2540-4a4c60edcb24&static_fare_key=TY%7CP1%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=1PiNIxuYlNCFLzkjQLivQg&expected_price_source=share&expected_price_currency=usd&expected_price=109&marker=741311
+130,109,USD,MSP,SRQ,"Sarasota, United States",US,2027-01-07,0,https://www.aviasales.com/search/MSP0701SRQ1?t=SY17993040001799319720000202MSPSRQ_7668fd71656cd3e5a7b1f5c081cf8bb6_9016&search_date=11122026&expected_price_uuid=01a265e5-9a30-8040-63fd-21058fa8dc7e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tQIcpQhQT9gDD_taLbAvZA&expected_price_source=share&expected_price_currency=usd&expected_price=109&marker=741311
+131,110,USD,DFW,CUN,"Cancun, Mexico",MX,2027-03-03,1,https://www.aviasales.com/search/DFW0303CUN1?t=VB18040851001804118520000497DFWMTYCUN_3d13d03dca315d2e31df6eb4e4858df8_9196&search_date=06122026&expected_price_uuid=01a249d2-79ce-8040-a132-d228db8c4b0a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XM-F58JyjkfFVXSd51yc0w&expected_price_source=share&expected_price_currency=usd&expected_price=110&marker=741311
+132,112,USD,DFW,SGF,"Springfield, United States",US,2026-12-21,0,https://www.aviasales.com/search/DFW2112SGF1?t=AA17978377801797843060000088DFWSGF_b5f6bacfc106b25a05273ee6dc0e6efc_9271&search_date=11122026&expected_price_uuid=01a266f4-022a-8030-ea1f-2ecd6349b425&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l-jXvcSpxz9cSyCNYJN4NA&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+133,112,USD,PHX,SBA,"Santa Barbara, United States",US,2026-12-21,0,https://www.aviasales.com/search/PHX2112SBA1?t=AA17978424601797845460000110PHXSBA_04aa29cf3aa8c256319df79ff74b1654_9272&search_date=11122026&expected_price_uuid=01a2676a-f0eb-8031-6e16-81ee50f04b22&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5YtIsBpENBlLEXP26q1LNA&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+134,112,USD,TPA,RIC,"Richmond, United States",US,2026-12-14,0,https://www.aviasales.com/search/TPA1412RIC1?t=G417972644801797271680000120PIERIC_2ebb8dd0da05375876f83c3f309b1d3f_9268&search_date=08122026&expected_price_uuid=01a257c3-b5e2-8040-aa9b-3fca6711d9cb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AcuoT_DIUbh6Tm25Vfl-Fg&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+135,112,USD,JFK,BDA,"Bermuda, Bermuda",BM,2027-01-07,0,https://www.aviasales.com/search/JFK0701BDA1?t=AA17993085001799319900000130JFKBDA_ce9645791890ca799322cec1c8de2905_9263&search_date=08122026&expected_price_uuid=01a256ee-91a4-8030-a4f6-5a14ee45be26&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rxmh3TJJ_SX3Qe83pParwA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+136,112,USD,TPA,BDL,"Hartford, United States",US,2026-12-23,1,https://www.aviasales.com/search/TPA2312BDL1?t=F917980172401798049220000533TPASJUBDL_b30497c2a3743ea770cedc88ba7f1ca2_9274&search_date=08122026&expected_price_uuid=01a25613-e202-8040-afa5-5b5321826260&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hRph0EwCA1T9e88x9pLlxA&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+137,112,USD,FLL,YHZ,"Halifax, Canada",CA,2026-12-21,0,https://www.aviasales.com/search/FLL2112YHZ1?t=PD17978748001797891600000220FLLYHZ_2bcc70a49cdcfe739a675a0f2ba198d6_9312&search_date=06122026&expected_price_uuid=01a24d88-7861-8031-6b9b-52416efae433&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=adFm-3gvQodMqgosrGWXlg&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+138,112,USD,ORD,MBL,"Manistee, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712MBL1?t=LF17975058001797514200000080ORDMBL_84e24975416009843886abf33cce4114_9321&search_date=07122026&expected_price_uuid=01a24e12-1714-8030-e0e1-9dfff4d0252c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qqgFSBcPkqF3OOAhIngOyA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+139,112,USD,DEN,CDR,"Chadron, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712CDR1?t=KG17975178001797522300000075DENCDR_a65a6447405dafb628ac24802b565413_9254&search_date=11122026&expected_price_uuid=01a2632c-dd57-8040-6edf-657090904817&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3y95CJt_HrHZmP6GZLydMw&expected_price_source=share&expected_price_currency=usd&expected_price=112&marker=741311
+140,113,USD,DFW,FSM,"Fort Smith, United States",US,2026-12-21,0,https://www.aviasales.com/search/DFW2112FSM1?t=AA17978412001797845640000074DFWFSM_239ef4049b2fc188bae6454a4375d068_9354&search_date=11122026&expected_price_uuid=01a26735-d505-8030-a7ff-b7cf81167027&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-VtfLk9Ky-VoJ6QC5aAQmQ&expected_price_source=share&expected_price_currency=usd&expected_price=113&marker=741311
+141,114,USD,CLT,SBY,"Salisbury-Ocean City, United States",US,2026-12-16,1,https://www.aviasales.com/search/CLT1612SBY1?t=MX17974011001797453360000871CLTMCOSBY_0455419b91bbf09c0b368656ea786f85_9462&search_date=06122026&expected_price_uuid=01a24d47-dd0d-8031-6cb3-cb8191ea5858&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nlc9sFVQ0rexk3_0vpPM2Q&expected_price_source=share&expected_price_currency=usd&expected_price=114&marker=741311
+142,116,USD,IAH,LBB,"Lubbock, United States",US,2027-01-09,1,https://www.aviasales.com/search/IAH0901LBB1?t=AA17994708001799490360000326IAHDFWLBB_fb253a776ec57b8da0125dd27518203e_9566&search_date=11122026&expected_price_uuid=01a264b8-db92-8031-6b0d-e66dbb86f016&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YRvf5uOjuRCdkFKBOC6PtQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=116&marker=741311
+143,115,USD,SEA,BZN,"Bozeman, United States",US,2027-01-23,0,https://www.aviasales.com/search/SEA2301BZN1?t=AS18007077001800717120000097SEABZN_c7f3bc111b94bde69aac5c0be09aaf17_9528&search_date=06122026&expected_price_uuid=01a24c61-94b1-8030-ab8a-e262d4a8e185&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZfHeH8J3sIZnAeTW3bYnxQ&expected_price_source=share&expected_price_currency=usd&expected_price=115&marker=741311
+144,116,USD,FLL,YMQ,"Montreal, Canada",CA,2027-01-13,2,https://www.aviasales.com/search/FLL1301YMQ1?t=PD17998368001799867220000507FLLYOWYTZYUL_3282ee7871a3e0db8e9e2062d30c617f_9637&search_date=07122026&expected_price_uuid=01a24ff7-3ffc-8040-6c10-99955042ded0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_8ZEooDbn4J2K80mPcagUA&expected_price_source=share&expected_price_currency=usd&expected_price=116&marker=741311
+145,117,USD,JFK,AUA,"Oranjestad, Aruba",AW,2027-01-12,1,https://www.aviasales.com/search/JFK1201AUA1?t=AA17997390001799772540000499JFKMIAAUA_1fd84c87243d6326b5acde46caeb2148_9660&search_date=09122026&expected_price_uuid=01a25914-ce9e-8031-2144-03029ea0de37&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aPhVuOU1D2P5rvw6shXSxQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=117&marker=741311
+146,117,USD,FLL,HPN,"Westchester County, United States",US,2026-12-18,1,https://www.aviasales.com/search/FLL1812HPN1?t=MX17975739001797592800000315FLLMYRHPN_86194367816640a594e36aeffd6d8c7a_9741&search_date=08122026&expected_price_uuid=01a254ac-6ef0-8031-6bda-88ec9b8cb418&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wLTVFCoJGakx1yM_cz2sgQ&expected_price_source=share&expected_price_currency=usd&expected_price=117&marker=741311
+147,119,USD,JFK,PLS,"Providenciales, Turks and Caicos Islands",TC,2027-01-07,1,https://www.aviasales.com/search/JFK0701PLS1?t=AA17993074801799331720000404JFKCLTPLS_71bb6c26a33955abed7431297198baf7_9878&search_date=08122026&expected_price_uuid=01a25422-47d4-8030-6f7e-17fd470b62da&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HZvjva0uWlSvb1sYvVOK1Q&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=119&marker=741311
+148,119,USD,JFK,PWM,"Portland, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612PWM1?t=AA17974026001797422340000329JFKDCAPWM_745dc8c5a17ab911a58655311c06ea91_9869&search_date=06122026&expected_price_uuid=01a24ba1-7815-8031-68c7-5e21aefb6c22&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5QEGZBEdnm_rtnzOpBHQgQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=119&marker=741311
+149,121,USD,PDX,STS,"Santa Rosa, United States",US,2026-12-20,0,https://www.aviasales.com/search/PDX2012STS1?t=AS17977502401797757320000118PDXSTS_3a79ad98142388042c825dfdd193af1e_9935&search_date=10122026&expected_price_uuid=01a25ff8-afa8-8030-aed2-19934153040a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C42teRg0Z8sBhsODc4YP1g&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=741311
+150,120,USD,MCO,SBN,"South Bend, United States",US,2027-03-11,0,https://www.aviasales.com/search/MCO1103SBN1?t=MX18047850601804795560000175MCOSBN_34adad124a8393b9ac13afe065784390_9885&search_date=10122026&expected_price_uuid=01a26027-e8d4-8040-280d-5fd6a794b3cf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=272iP7IkqXZFk00UMCBEFA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=120&marker=741311
+151,121,USD,FLL,YOW,"Ottawa, Canada",CA,2026-12-20,0,https://www.aviasales.com/search/FLL2012YOW1?t=PD17977677001797780300000210FLLYOW_49089612fd58ae8b5366de0dbdce5e31_10079&search_date=05122026&expected_price_uuid=01a245e9-5223-8030-2454-26ebf955e616&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3T3HvdLjXUhC-7kUqoN1WQ&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=741311
+152,121,USD,BOS,BHB,"Bar Harbor, United States",US,2026-12-21,0,https://www.aviasales.com/search/BOS2112BHB1?t=9K17978728801797877980000085BOSBHB_4e7358a303441bda7503c78dc37b9e91_9980&search_date=11122026&expected_price_uuid=01a2630c-aa50-8030-69ad-43a2765f55d9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OBidPNT2X_pyw4XZ0VQutA&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=741311
+153,121,USD,DEN,PUB,"Pueblo, United States",US,2026-12-22,0,https://www.aviasales.com/search/DEN2212PUB1?t=KG17979504001797953100000045DENPUB_95d0b486f02eadee0e05d2abc05b7883_10040&search_date=12122026&expected_price_uuid=01a26880-2169-8030-6ed3-9dee2348b5a7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iM2HevxoQGSY714t7krDVw&expected_price_source=share&expected_price_currency=usd&expected_price=121&marker=741311
+154,123,USD,CLT,CHO,"Charlottesville, United States",US,2026-12-17,0,https://www.aviasales.com/search/CLT1712CHO1?t=AA17974914001797496200000080CLTCHO_20ba3e22c693464e2178a4c360ae4adf_10219&search_date=07122026&expected_price_uuid=01a24ffa-3298-8030-ec63-ac416301fe8b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OR9i5KUt0sM7KVqyuf1GnQ&expected_price_source=share&expected_price_currency=usd&expected_price=123&marker=741311
+155,123,USD,AUS,MFE,"McAllen, United States",US,2026-12-13,1,https://www.aviasales.com/search/AUS1312MFE1?t=AA17971380001797151980000233AUSDFWMFE_7f71b407663e93c144da2a4d04ef3cf5_10253&search_date=07122026&expected_price_uuid=01a252c6-1084-8040-693b-1490f424d43d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KD1QV6hADmhK0Dd-wZqrDQ&expected_price_source=share&expected_price_currency=usd&expected_price=123&marker=741311
+156,124,USD,LAS,GEG,"Spokane, United States",US,2027-02-22,0,https://www.aviasales.com/search/LAS2202GEG1?t=WN18033354001803344100000145LASGEG_bd8055362ff1262b44ef72a77d76e844_10289&search_date=12122026&expected_price_uuid=01a268f2-7ca2-8040-2631-59711be5debf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o1oug-__1up0sRF5Hvk8OQ&expected_price_source=share&expected_price_currency=usd&expected_price=124&marker=741311
+157,125,USD,LAS,BOI,"Boise, United States",US,2027-01-04,1,https://www.aviasales.com/search/LAS0401BOI1?t=WN17991024001799158500000875LASSANBOI_382028fe8ad0d57869aa634ca1de58e6_10275&search_date=10122026&expected_price_uuid=01a25ddf-e326-8040-a2ed-6046ff56a677&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eGnGO0XL34fiiBaPSreF5g&expected_price_source=share&expected_price_currency=usd&expected_price=125&marker=741311
+158,125,USD,CLT,EVV,"Evansville, United States",US,2026-12-16,1,https://www.aviasales.com/search/CLT1612EVV1?t=MX17974011001797436920000657CLTMCOEVV_47e10c84c0d7a5cf8e7941ef62323867_10366&search_date=06122026&expected_price_uuid=01a24c46-d28e-8030-a81a-7c2fd559cbf8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2Yb0slxM0KWkySwnd7smeg&expected_price_source=share&expected_price_currency=usd&expected_price=125&marker=741311
+159,125,USD,CLT,ELM,"Elmira, United States",US,2026-12-15,1,https://www.aviasales.com/search/CLT1512ELM1?t=G417973517201797442020001505CLTMCOSFBELM_861ccfb3a0ca75dd954b345182d09257_10424&search_date=05122026&expected_price_uuid=01a24761-6f1b-8030-eae5-9abbf1889da7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ECnR5HT8zuhEVdWRlowwrg&expected_price_source=share&expected_price_currency=usd&expected_price=125&marker=741311
+160,126,USD,PHX,BFL,"Bakersfield, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHX1812BFL1?t=AA17976336601797635820000096PHXBFL_5ea637a450ed47330739f993fd1136b7_10427&search_date=08122026&expected_price_uuid=01a2579f-2bc2-8030-ebfc-8f0ac9ea3be1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8x3LBq4olgcmeCd9ArLJUw&expected_price_source=share&expected_price_currency=usd&expected_price=126&marker=741311
+161,127,USD,IAH,MTY,"Monterrey, Mexico",MX,2026-12-12,0,https://www.aviasales.com/search/IAH1212MTY1?t=VB17970906001797096300000095IAHMTY_68c7b4600253e066ac4f47ec8f8f194f_10605&search_date=05122026&expected_price_uuid=01a247e7-7710-8040-603c-ee4a8c0ff878&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JM-Ua3IiABuUQJ_e6PWuWA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=127&marker=741311
+162,127,USD,BOS,PUJ,"Punta Cana, Dominican Republic",DO,2027-01-04,1,https://www.aviasales.com/search/BOS0401PUJ1?t=F917990583001799152320001507BOSSJUPUJ_7e600ef5eb2ef2566461d03c2ee8d522_10538&search_date=12122026&expected_price_uuid=01a268b2-95f8-8040-607d-0901b5360b90&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8AkW08b8Kw1hLP83IIwFUA&expected_price_source=share&expected_price_currency=usd&expected_price=127&marker=741311
+163,129,USD,DEN,LNK,"Lincoln, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712LNK1?t=UA17975391001797548280000093DENLNK_2f3c6063cf18d0152b2aa60336a033c9_10600&search_date=11122026&expected_price_uuid=01a2632c-fb8d-8040-2099-978113acec8d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=abfcGqXsg5g0Ylg7GblsqA&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+164,129,USD,DEN,MTJ,"Montrose, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712MTJ1?t=UA17975139601797517980000067DENMTJ_4ed831974d7bdf90d4bb701292d81cfa_10600&search_date=11122026&expected_price_uuid=01a2632c-ee0c-8040-a1b6-8faf1e3a3095&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8x4QJGbLDdPckWzaskE1cQ&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+165,129,USD,MIA,GCM,"Georgetown, Cayman Islands",KY,2027-01-04,0,https://www.aviasales.com/search/MIA0401GCM1?t=AA17990571601799063520000106MIAGCM_3c0cc90a7e64dce37c8719723d691a7b_10658&search_date=06122026&expected_price_uuid=01a24c30-e9ce-8030-ef57-15c593542203&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Nez2Vo09sZxbUWsSIejAjg&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+166,129,USD,DEN,BFF,"Scottsbluff, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712BFF1?t=UA17975253601797529020000061DENBFF_625b69b1f11ba46386a1fc967fba818d_10600&search_date=11122026&expected_price_uuid=01a2632c-f3aa-8040-255b-cb8b21bfa08a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=osrmhblcsesxFczzQYFIxg&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+167,129,USD,DFW,CLL,"College Station, United States",US,2026-12-18,0,https://www.aviasales.com/search/DFW1812CLL1?t=AA17975854801797589260000063DFWCLL_05aea9ace7542cc6f087c0d294060106_10675&search_date=08122026&expected_price_uuid=01a25727-18a6-8030-a377-3b1f88f1c9ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kjn8XAtzsYP8aV2j30Lrww&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+168,129,USD,JFK,MBJ,"Montego Bay, Jamaica",JM,2027-01-29,0,https://www.aviasales.com/search/JFK2901MBJ1?t=B618012257401801240620000248JFKMBJ_d3f5cebedd2925d185071ee737706c76_10740&search_date=07122026&expected_price_uuid=01a2521e-48db-8030-a8f8-42a27926d5d7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QuGrExxXw08619_3QezSWA&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+169,129,USD,PHL,ILM,"Wilmington, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHL1812ILM1?t=AA17975835001797590640000119PHLILM_48f7e204303a51e364a9a36e27e627f6_10675&search_date=08122026&expected_price_uuid=01a257c5-b429-8030-6572-3939fa052bac&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HSUVtAGtCgsgmAZ1vXvcWw&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+170,129,USD,CLT,TRI,"Blountville, United States",US,2026-12-18,0,https://www.aviasales.com/search/CLT1812TRI1?t=AA17975785801797582660000068CLTTRI_d3e61b1b6928ac444474985d22b4a01d_10739&search_date=08122026&expected_price_uuid=01a253ab-a795-8031-6fdd-ab5cda743e11&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ISSD3QO3ADe53hiE33UWkQ&expected_price_source=share&expected_price_currency=usd&expected_price=129&marker=741311
+171,130,USD,PHX,YUM,"Yuma, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHX1812YUM1?t=AA17976340801797638340000071PHXYUM_1072285b4a9ca9054dab636bbabc95de_10758&search_date=08122026&expected_price_uuid=01a25816-d512-8030-2a7f-6ecffe649d3b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XxpaZbmMFhyqw6AIY9BkgQ&expected_price_source=share&expected_price_currency=usd&expected_price=130&marker=741311
+172,132,USD,MCO,GUA,"Guatemala City, Guatemala",GT,2027-01-20,0,https://www.aviasales.com/search/MCO2001GUA1?t=Q618004456801800453120000184MCOGUA_277d6fa11baa7ba29f1664694bd9b8ae_10982&search_date=08122026&expected_price_uuid=01a2543e-86c8-8030-2a63-36b469036cd2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WmRjl5_46aiMvY_THzUWsg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=132&marker=741311
+173,134,USD,LAX,OMA,"Omaha, United States",US,2026-12-18,0,https://www.aviasales.com/search/LAX1812OMA1?t=AA17976188401797638100000201LAXOMA_79b18029760676448ff003372dfcf6e0_11156&search_date=08122026&expected_price_uuid=01a254c3-97d0-8030-689c-69ba8c721dcf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BF1CaTOSQT5jHje1hc2UHw&expected_price_source=share&expected_price_currency=usd&expected_price=134&marker=741311
+174,134,USD,MCO,ISP,"Islip, United States",US,2027-01-10,2,https://www.aviasales.com/search/MCO1001ISP1?t=WN17995713001799595900000410MCOBDLBWIISP_d063f286bb2dac96f45b83cc5564b820_11102&search_date=06122026&expected_price_uuid=01a24ad1-4bdf-8040-6461-bf28c3533b91&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eEpCfMrTt_q2ha9dytgQAQ&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=134&marker=741311
+175,135,USD,CLT,BHM,"Birmingham, United States",US,2026-12-17,0,https://www.aviasales.com/search/CLT1712BHM1?t=AA17974989001797501060000096CLTBHM_c843e19f1cbf793ab3225fa9a6911422_11259&search_date=07122026&expected_price_uuid=01a24f88-bf82-8030-69fe-dd5114587d71&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P0NO2XSmW42IMjSGhsjqCQ&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=741311
+176,135,USD,ORD,ALO,"Waterloo, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712ALO1?t=AA17975466001797551940000089ORDALO_d11884691dae9bcd1959f3833e7103df_11208&search_date=07122026&expected_price_uuid=01a24ec6-70f1-8030-22f2-d942774a2918&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=II_j6-DTeOnXTHghvg-ygg&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=135&marker=741311
+177,136,USD,DFW,LAW,"Lawton, United States",US,2026-12-22,0,https://www.aviasales.com/search/DFW2212LAW1?t=AA17979294001797933720000072DFWLAW_db168b843151a2b33a35c0583e10e57e_11285&search_date=12122026&expected_price_uuid=01a267e9-fcd8-8030-6e46-9a9cd11413e2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J2j0MRHtdT5IFSq5EYK-KQ&expected_price_source=share&expected_price_currency=usd&expected_price=136&marker=741311
+178,136,USD,IAH,SLP,"San Luis Potosi, Mexico",MX,2026-12-14,1,https://www.aviasales.com/search/IAH1412SLP1?t=VB17972862001797362400001270IAHMTYSLP_2cdd1e7c41932d77df21970e0d051df5_11226&search_date=10122026&expected_price_uuid=01a26112-0c37-8040-a989-d12e07df21bb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IzFmRL_RLbs-cABYPXvn4A&origin_airports=0&expected_price_source=share&expected_price_currency=usd&expected_price=136&marker=741311
+179,136,USD,PHL,DAY,"Dayton, United States",US,2026-12-21,0,https://www.aviasales.com/search/PHL2112DAY1?t=AA17978805001797887580000118PHLDAY_905b1cc8003eaf295192044e724aecfb_11285&search_date=11122026&expected_price_uuid=01a26783-494c-8031-6513-b5d8a948d2e9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QpJDEQ4zz5bEnznbOFdtIg&expected_price_source=share&expected_price_currency=usd&expected_price=136&marker=741311
+180,136,USD,CLT,HHH,"Hilton Head, United States",US,2026-12-21,0,https://www.aviasales.com/search/CLT2112HHH1?t=AA17978589601797863400000074CLTHHH_62c9c9aef6decd575c1d112046f7cf82_11259&search_date=11122026&expected_price_uuid=01a26767-42f2-8030-2d03-74eb91862e49&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EzcqwUi6v-0_5EXUeMfJ6w&expected_price_source=share&expected_price_currency=usd&expected_price=136&marker=741311
+181,137,USD,CLT,SHD,"Staunton, United States",US,2026-12-22,0,https://www.aviasales.com/search/CLT2212SHD1?marker=741311
+182,138,USD,MCO,MKE,"Milwaukee, United States",US,2027-01-16,1,https://www.aviasales.com/search/MCO1601MKE1?marker=741311
+183,138,USD,MIA,SDQ,"Santo Domingo, Dominican Republic",DO,2027-01-23,0,https://www.aviasales.com/search/MIA2301SDQ1?marker=741311
+184,138,USD,PHX,GCN,"Grand Canyon, United States",US,2026-12-21,0,https://www.aviasales.com/search/PHX2112GCN1?marker=741311
+185,139,USD,DFW,FWA,"Fort Wayne, United States",US,2026-12-16,1,https://www.aviasales.com/search/DFW1612FWA1?marker=741311
+186,140,USD,MSP,YEA,"Edmonton, Canada",CA,2027-05-07,1,https://www.aviasales.com/search/MSP0705YEA1?marker=741311
+187,143,USD,DFW,JAC,"Jackson, United States",US,2026-12-21,0,https://www.aviasales.com/search/DFW2112JAC1?marker=741311
+188,143,USD,LAX,HNL,"Honolulu, United States",US,2026-12-14,1,https://www.aviasales.com/search/LAX1412HNL1?marker=741311
+189,143,USD,CLT,HAR,"Harrisburg, United States",US,2026-12-15,1,https://www.aviasales.com/search/CLT1512HAR1?marker=741311
+190,145,USD,MIA,BOG,"Bogota, Colombia",CO,2027-02-03,1,https://www.aviasales.com/search/MIA0302BOG1?marker=741311
+191,146,USD,DFW,BMI,"Bloomington, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512BMI1?marker=741311
+192,146,USD,DFW,CRP,"Corpus Christi, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512CRP1?marker=741311
+193,146,USD,FLL,BQN,"Aguadilla, Puerto Rico",PR,2027-03-11,0,https://www.aviasales.com/search/FLL1103BQN1?marker=741311
+194,146,USD,DCA,CRW,"Charleston, United States",US,2026-12-15,0,https://www.aviasales.com/search/DCA1512CRW1?marker=741311
+195,146,USD,JFK,STI,"Santiago, Dominican Republic",DO,2026-12-13,1,https://www.aviasales.com/search/JFK1312STI1?marker=741311
+196,146,USD,ORD,LSE,"La Crosse, United States",US,2026-12-15,0,https://www.aviasales.com/search/ORD1512LSE1?marker=741311
+197,147,USD,CLT,DAB,"Daytona Beach, United States",US,2026-12-15,0,https://www.aviasales.com/search/CLT1512DAB1?marker=741311
+198,148,USD,ORD,LIT,"Little Rock, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612LIT1?marker=741311
+199,148,USD,DCA,LIR,"Liberia, Costa Rica",CR,2027-01-11,1,https://www.aviasales.com/search/DCA1101LIR1?marker=741311
+200,148,USD,JFK,SVD,"St Vincent, Saint Vincent and the Grenadines",VC,2027-01-24,0,https://www.aviasales.com/search/JFK2401SVD1?marker=741311
+201,148,USD,MIA,CTG,"Cartagena, Colombia",CO,2027-01-10,1,https://www.aviasales.com/search/MIA1001CTG1?marker=741311
+202,148,USD,MIA,VPS,"Fort Walton Beach, United States",US,2026-12-16,0,https://www.aviasales.com/search/MIA1612VPS1?marker=741311
+203,148,USD,MIA,HAV,"Havana, Cuba",CU,2027-02-16,1,https://www.aviasales.com/search/MIA1602HAV1?marker=741311
+204,148,USD,DCA,AGS,"Augusta, United States",US,2026-12-15,0,https://www.aviasales.com/search/DCA1512AGS1?marker=741311
+205,149,USD,LAS,IPL,"Imperial, United States",US,2026-12-18,1,https://www.aviasales.com/search/LAS1812IPL1?marker=741311
+206,149,USD,CLT,ERI,"Erie, United States",US,2026-12-16,1,https://www.aviasales.com/search/CLT1612ERI1?marker=741311
+207,149,USD,JFK,OAX,"Oaxaca, Mexico",MX,2027-02-16,1,https://www.aviasales.com/search/JFK1602OAX1?marker=741311
+208,149,USD,JFK,KIN,"Kingston, Jamaica",JM,2027-02-24,1,https://www.aviasales.com/search/JFK2402KIN1?marker=741311
+209,149,USD,MCO,FPO,"Freeport, Bahamas",BS,2026-12-16,2,https://www.aviasales.com/search/MCO1612FPO1?marker=741311
+210,150,USD,DFW,MLU,"Monroe, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512MLU1?marker=741311
+211,150,USD,ORD,MLI,"Moline, United States",US,2026-12-15,0,https://www.aviasales.com/search/ORD1512MLI1?marker=741311
+212,150,USD,CLT,HTS,"Huntington, United States",US,2026-12-15,0,https://www.aviasales.com/search/CLT1512HTS1?marker=741311
+213,150,USD,LAX,OGG,"Kahului, United States",US,2026-12-13,1,https://www.aviasales.com/search/LAX1312OGG1?marker=741311
+214,150,USD,ORD,MWA,"Marion, United States",US,2026-12-15,0,https://www.aviasales.com/search/ORD1512MWA1?marker=741311
+215,151,USD,DFW,LCH,"Lake Charles, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612LCH1?marker=741311
+216,151,USD,DFW,GGG,"Longview, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612GGG1?marker=741311
+217,151,USD,DFW,GPT,"Gulfport, United States",US,2026-12-16,0,https://www.aviasales.com/search/DFW1612GPT1?marker=741311
+218,151,USD,ORD,SPI,"Springfield, United States",US,2026-12-15,0,https://www.aviasales.com/search/ORD1512SPI1?marker=741311
+219,151,USD,PHL,BTV,"Burlington, United States",US,2026-12-17,0,https://www.aviasales.com/search/PHL1712BTV1?marker=741311
+220,151,USD,CLT,EWN,"New Bern, United States",US,2026-12-16,0,https://www.aviasales.com/search/CLT1612EWN1?marker=741311
+221,152,USD,MIA,SHV,"Shreveport, United States",US,2026-12-16,2,https://www.aviasales.com/search/MIA1612SHV1?marker=741311
+222,152,USD,IAD,SAL,"San Salvador, El Salvador",SV,2027-01-09,1,https://www.aviasales.com/search/IAD0901SAL1?marker=741311
+223,152,USD,FLL,GYE,"Guayaquil, Ecuador",EC,2027-01-13,2,https://www.aviasales.com/search/FLL1301GYE1?marker=741311
+224,153,USD,DFW,SGU,"Saint George, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512SGU1?marker=741311
+225,153,USD,PHX,FCA,"Kalispell, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHX1812FCA1?marker=741311
+226,154,USD,LAX,PVR,"Puerto Vallarta, Mexico",MX,2027-01-30,1,https://www.aviasales.com/search/LAX3001PVR1?marker=741311
+227,154,USD,TPA,ILG,"Wilmington, United States",US,2027-01-01,0,https://www.aviasales.com/search/TPA0101ILG1?marker=741311
+228,154,USD,DEN,PVU,"Provo, United States",US,2026-12-22,1,https://www.aviasales.com/search/DEN2212PVU1?marker=741311
+229,155,USD,LAX,ZLO,"Manzanillo, Mexico",MX,2027-01-12,1,https://www.aviasales.com/search/LAX1201ZLO1?marker=741311
+230,155,USD,SEA,JNU,"Juneau, United States",US,2026-12-14,0,https://www.aviasales.com/search/SEA1412JNU1?marker=741311
+231,156,USD,DEN,CEZ,"Cortez, United States",US,2026-12-16,0,https://www.aviasales.com/search/DEN1612CEZ1?marker=741311
+232,158,USD,PDX,ANC,"Anchorage, United States",US,2027-01-15,1,https://www.aviasales.com/search/PDX1501ANC1?marker=741311
+233,161,USD,ORD,CID,"Cedar Rapids, United States",US,2026-12-27,0,https://www.aviasales.com/search/ORD2712CID1?marker=741311
+234,161,USD,IAH,MAF,"Midland, United States",US,2027-01-14,1,https://www.aviasales.com/search/IAH1401MAF1?marker=741311
+235,161,USD,RDU,BZE,"Belize City, Belize",BZ,2027-01-29,0,https://www.aviasales.com/search/RDU2901BZE1?marker=741311
+236,161,USD,MIA,CYB,"Cayman Brac, Cayman Islands",KY,2027-01-04,2,https://www.aviasales.com/search/MIA0401CYB1?marker=741311
+237,161,USD,DEN,ALS,"Alamosa, United States",US,2026-12-22,0,https://www.aviasales.com/search/DEN2212ALS1?marker=741311
+238,163,USD,CLT,MGM,"Montgomery, United States",US,2026-12-18,0,https://www.aviasales.com/search/CLT1812MGM1?marker=741311
+239,163,USD,ORD,AZO,"Kalamazoo, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712AZO1?marker=741311
+240,163,USD,RDU,USA,"Concord, United States",US,2027-03-18,1,https://www.aviasales.com/search/RDU1803USA1?marker=741311
+241,164,USD,MCO,PGD,"Punta Gorda, United States",US,2026-12-17,1,https://www.aviasales.com/search/MCO1712PGD1?marker=741311
+242,164,USD,BOS,MVY,"Martha's Vineyard, United States",US,2026-12-22,0,https://www.aviasales.com/search/BOS2212MVY1?marker=741311
+243,165,USD,PHX,DRO,"Durango, United States",US,2026-12-18,0,https://www.aviasales.com/search/PHX1812DRO1?marker=741311
+244,165,USD,DEN,DDC,"Dodge City, United States",US,2027-03-14,0,https://www.aviasales.com/search/DEN1403DDC1?marker=741311
+245,166,USD,DFW,TYR,"Tyler, United States",US,2026-12-20,0,https://www.aviasales.com/search/DFW2012TYR1?marker=741311
+246,166,USD,JFK,GEO,"Georgetown, Guyana",GY,2027-02-22,0,https://www.aviasales.com/search/JFK2202GEO1?marker=741311
+247,167,USD,MIA,LIM,"Lima, Peru",PE,2027-01-19,1,https://www.aviasales.com/search/MIA1901LIM1?marker=741311
+248,167,USD,ORD,CZM,"Cozumel, Mexico",MX,2027-02-25,1,https://www.aviasales.com/search/ORD2502CZM1?marker=741311
+249,168,USD,DFW,MOB,"Mobile, United States",US,2026-12-20,0,https://www.aviasales.com/search/DFW2012MOB1?marker=741311
+250,168,USD,DFW,BRO,"Brownsville, United States",US,2026-12-18,0,https://www.aviasales.com/search/DFW1812BRO1?marker=741311
+251,168,USD,CLT,FNT,"Flint, United States",US,2026-12-22,1,https://www.aviasales.com/search/CLT2212FNT1?marker=741311
+252,168,USD,MIA,VRB,"Vero Beach, United States",US,2026-12-16,2,https://www.aviasales.com/search/MIA1612VRB1?marker=741311
+253,168,USD,ORD,AUW,"Wausau, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712AUW1?marker=741311
+254,170,USD,BOS,CLO,"Cali, Colombia",CO,2026-12-30,2,https://www.aviasales.com/search/BOS3012CLO1?marker=741311
+255,170,USD,LAS,MFR,"Medford, United States",US,2027-01-22,2,https://www.aviasales.com/search/LAS2201MFR1?marker=741311
+256,171,USD,DFW,LRD,"Laredo, United States",US,2026-12-19,0,https://www.aviasales.com/search/DFW1912LRD1?marker=741311
+257,171,USD,CLT,OAJ,"Jacksonville, United States",US,2026-12-18,0,https://www.aviasales.com/search/CLT1812OAJ1?marker=741311
+258,171,USD,PHL,MLM,"Morelia, Mexico",MX,2026-12-31,1,https://www.aviasales.com/search/PHL3112MLM1?marker=741311
+259,172,USD,AUS,LAR,"Laramie, United States",US,2026-12-15,1,https://www.aviasales.com/search/AUS1512LAR1?marker=741311
+260,173,USD,DEN,GRR,"Grand Rapids, United States",US,2026-12-16,1,https://www.aviasales.com/search/DEN1612GRR1?marker=741311
+261,173,USD,DEN,ACA,"Acapulco, Mexico",MX,2027-01-18,2,https://www.aviasales.com/search/DEN1801ACA1?marker=741311
+262,174,USD,PHX,CNM,"Carlsbad, United States",US,2026-12-15,2,https://www.aviasales.com/search/PHX1512CNM1?marker=741311
+263,174,USD,JFK,LRM,"La Romana, Dominican Republic",DO,2026-12-31,1,https://www.aviasales.com/search/JFK3112LRM1?marker=741311
+264,174,USD,MIA,MLB,"Melbourne, United States",US,2026-12-20,1,https://www.aviasales.com/search/MIA2012MLB1?marker=741311
+265,174,USD,CLT,SAP,"San Pedro Sula, Honduras",HN,2026-12-31,1,https://www.aviasales.com/search/CLT3112SAP1?marker=741311
+266,177,USD,LAX,SJD,"San Jose Del Cabo, Mexico",MX,2027-01-15,1,https://www.aviasales.com/search/LAX1501SJD1?marker=741311
+267,179,USD,RDU,STT,"Saint Thomas, U.S. Virgin Islands",VI,2026-12-29,1,https://www.aviasales.com/search/RDU2912STT1?marker=741311
+268,180,USD,FLL,LNS,"Lancaster, United States",US,2026-12-22,1,https://www.aviasales.com/search/FLL2212LNS1?marker=741311
+269,180,USD,JFK,SLU,"Castries, Saint Lucia",LC,2026-12-30,1,https://www.aviasales.com/search/JFK3012SLU1?marker=741311
+270,180,USD,ORD,EAU,"Eau Claire, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612EAU1?marker=741311
+271,181,USD,MSP,MOT,"Minot, United States",US,2026-12-22,1,https://www.aviasales.com/search/MSP2212MOT1?marker=741311
+272,181,USD,LAS,GUP,"Gallup, United States",US,2026-12-16,1,https://www.aviasales.com/search/LAS1612GUP1?marker=741311
+273,181,USD,BOS,PQI,"Presque Isle, United States",US,2026-12-22,0,https://www.aviasales.com/search/BOS2212PQI1?marker=741311
+274,183,USD,DFW,DGO,"Durango, Mexico",MX,2027-01-02,1,https://www.aviasales.com/search/DFW0201DGO1?marker=741311
+275,184,USD,IAD,SJO,"San Jose, Costa Rica",CR,2027-01-02,1,https://www.aviasales.com/search/IAD0201SJO1?marker=741311
+276,184,USD,ORD,CGI,"Cape Girardeau, United States",US,2026-12-18,0,https://www.aviasales.com/search/ORD1812CGI1?marker=741311
+277,185,USD,LAX,KOA,"Kailua-Kona, United States",US,2027-01-13,0,https://www.aviasales.com/search/LAX1301KOA1?marker=741311
+278,185,USD,MSP,TVF,"Thief River Falls, United States",US,2026-12-18,0,https://www.aviasales.com/search/MSP1812TVF1?marker=741311
+279,185,USD,MIA,GGT,"George Town, Bahamas",BS,2026-12-22,1,https://www.aviasales.com/search/MIA2212GGT1?marker=741311
+280,187,USD,ORD,LAP,"La Paz, Mexico",MX,2027-02-19,1,https://www.aviasales.com/search/ORD1902LAP1?marker=741311
+281,189,USD,ORD,MZT,"Mazatlan, Mexico",MX,2027-01-08,1,https://www.aviasales.com/search/ORD0801MZT1?marker=741311
+282,189,USD,MCO,BGA,"Bucaramanga, Colombia",CO,2027-01-16,1,https://www.aviasales.com/search/MCO1601BGA1?marker=741311
+283,189,USD,DEN,LBF,"North Platte, United States",US,2026-12-18,0,https://www.aviasales.com/search/DEN1812LBF1?marker=741311
+284,190,USD,TPA,TOL,"Toledo, United States",US,2026-12-22,0,https://www.aviasales.com/search/TPA2212TOL1?marker=741311
+285,195,USD,PHL,MHT,"Manchester, United States",US,2026-12-22,0,https://www.aviasales.com/search/PHL2212MHT1?marker=741311
+286,195,USD,LAX,REX,"Reynosa, Mexico",MX,2026-12-15,1,https://www.aviasales.com/search/LAX1512REX1?marker=741311
+287,198,USD,IAH,AEX,"Alexandria, United States",US,2026-12-17,0,https://www.aviasales.com/search/IAH1712AEX1?marker=741311
+288,200,USD,MIA,POS,"Port Of Spain, Trinidad and Tobago",TT,2027-02-13,1,https://www.aviasales.com/search/MIA1302POS1?marker=741311
+289,203,USD,JFK,DUJ,"Du Bois, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612DUJ1?marker=741311
+290,203,USD,LAX,BLI,"Bellingham, United States",US,2026-12-19,1,https://www.aviasales.com/search/LAX1912BLI1?marker=741311
+291,205,USD,ORD,ATW,"Appleton, United States",US,2026-12-21,1,https://www.aviasales.com/search/ORD2112ATW1?marker=741311
+292,206,USD,LAX,ITO,"Hilo, United States",US,2027-01-05,1,https://www.aviasales.com/search/LAX0501ITO1?marker=741311
+293,206,USD,IAD,COS,"Colorado Springs, United States",US,2027-02-01,1,https://www.aviasales.com/search/IAD0102COS1?marker=741311
+294,207,USD,SAN,EGE,"Vail, United States",US,2027-01-29,1,https://www.aviasales.com/search/SAN2901EGE1?marker=741311
+295,207,USD,LAX,TIJ,"Tijuana, Mexico",MX,2027-02-16,2,https://www.aviasales.com/search/LAX1602TIJ1?marker=741311
+296,209,USD,MCO,MDE,"Medellin, Colombia",CO,2026-12-31,0,https://www.aviasales.com/search/MCO3112MDE1?marker=741311
+297,209,USD,MIA,DUB,"Dublin, Ireland",IE,2026-12-18,0,https://www.aviasales.com/search/MIA1812DUB1?marker=741311
+298,210,USD,PHL,HGR,"Hagerstown, United States",US,2026-12-21,1,https://www.aviasales.com/search/PHL2112HGR1?marker=741311
+299,211,USD,DEN,PSC,"Pasco, United States",US,2026-12-19,1,https://www.aviasales.com/search/DEN1912PSC1?marker=741311
+300,211,USD,MIA,EIS,"Beef Island, British Virgin Islands",VG,2027-01-02,1,https://www.aviasales.com/search/MIA0201EIS1?marker=741311
+301,211,USD,FLL,YXE,"Saskatoon, Canada",CA,2027-01-08,2,https://www.aviasales.com/search/FLL0801YXE1?marker=741311
+302,212,USD,IAH,HRL,"Harlingen, United States",US,2026-12-16,1,https://www.aviasales.com/search/IAH1612HRL1?marker=741311
+303,214,USD,ATL,ELH,"North Eleuthera, Bahamas",BS,2027-01-15,2,https://www.aviasales.com/search/ATL1501ELH1?marker=741311
+304,215,USD,LAX,RAP,"Rapid City, United States",US,2026-12-21,1,https://www.aviasales.com/search/LAX2112RAP1?marker=741311
+305,216,USD,JFK,BFD,"Bradford, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612BFD1?marker=741311
+306,216,USD,MSP,CYS,"Cheyenne, United States",US,2026-12-18,1,https://www.aviasales.com/search/MSP1812CYS1?marker=741311
+307,217,USD,DEN,PIR,"Pierre, United States",US,2026-12-18,0,https://www.aviasales.com/search/DEN1812PIR1?marker=741311
+308,217,USD,DEN,CNY,"Moab, United States",US,2026-12-22,0,https://www.aviasales.com/search/DEN2212CNY1?marker=741311
+309,217,USD,LAX,PXM,"Puerto Escondido, Mexico",MX,2027-02-17,2,https://www.aviasales.com/search/LAX1702PXM1?marker=741311
+310,219,USD,ORD,CMX,"Hancock, United States",US,2026-12-16,0,https://www.aviasales.com/search/ORD1612CMX1?marker=741311
+311,219,USD,LAX,AGU,"Aguascalientes, Mexico",MX,2026-12-15,0,https://www.aviasales.com/search/LAX1512AGU1?marker=741311
+312,220,USD,DEN,ATY,"Watertown, United States",US,2026-12-14,0,https://www.aviasales.com/search/DEN1412ATY1?marker=741311
+313,220,USD,JFK,LEB,"Lebanon, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612LEB1?marker=741311
+314,220,USD,ORD,OWB,"Owensboro, United States",US,2026-12-21,0,https://www.aviasales.com/search/ORD2112OWB1?marker=741311
+315,220,USD,MSP,TVC,"Traverse City, United States",US,2026-12-16,1,https://www.aviasales.com/search/MSP1612TVC1?marker=741311
+316,221,USD,DEN,PRC,"Prescott, United States",US,2026-12-15,0,https://www.aviasales.com/search/DEN1512PRC1?marker=741311
+317,221,USD,DEN,HYS,"Hays, United States",US,2026-12-15,0,https://www.aviasales.com/search/DEN1512HYS1?marker=741311
+318,222,USD,DFW,GRI,"Grand Island, United States",US,2026-12-22,2,https://www.aviasales.com/search/DFW2212GRI1?marker=741311
+319,222,USD,ORD,JST,"Johnstown, United States",US,2026-12-17,0,https://www.aviasales.com/search/ORD1712JST1?marker=741311
+320,223,USD,DEN,AMA,"Amarillo, United States",US,2026-12-22,1,https://www.aviasales.com/search/DEN2212AMA1?marker=741311
+321,223,USD,MCO,ECP,"Panama City, United States",US,2026-12-16,1,https://www.aviasales.com/search/MCO1612ECP1?marker=741311
+322,225,USD,DEN,COD,"Cody, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712COD1?marker=741311
+323,225,USD,DEN,ASE,"Aspen, United States",US,2026-12-17,0,https://www.aviasales.com/search/DEN1712ASE1?marker=741311
+324,225,USD,IAH,ABI,"Abilene, United States",US,2026-12-15,0,https://www.aviasales.com/search/IAH1512ABI1?marker=741311
+325,225,USD,DEN,RKS,"Rock Springs, United States",US,2026-12-18,0,https://www.aviasales.com/search/DEN1812RKS1?marker=741311
+326,226,USD,DEN,CPR,"Casper, United States",US,2026-12-18,0,https://www.aviasales.com/search/DEN1812CPR1?marker=741311
+327,226,USD,IAD,ITH,"Ithaca, United States",US,2026-12-22,0,https://www.aviasales.com/search/IAD2212ITH1?marker=741311
+328,227,USD,MIA,TQO,"Tulum, Mexico",MX,2026-12-13,1,https://www.aviasales.com/search/MIA1312TQO1?marker=741311
+329,227,USD,IAD,BKW,"Beckley, United States",US,2026-12-20,2,https://www.aviasales.com/search/IAD2012BKW1?marker=741311
+330,227,USD,LAX,YYJ,"Victoria, Canada",CA,2026-12-15,2,https://www.aviasales.com/search/LAX1512YYJ1?marker=741311
+331,228,USD,DFW,MEI,"Meridian, United States",US,2026-12-16,1,https://www.aviasales.com/search/DFW1612MEI1?marker=741311
+332,228,USD,DEN,HLN,"Helena, United States",US,2026-12-15,0,https://www.aviasales.com/search/DEN1512HLN1?marker=741311
+333,229,USD,DEN,SVC,"Silver City, United States",US,2026-12-21,2,https://www.aviasales.com/search/DEN2112SVC1?marker=741311
+334,230,USD,DFW,JLN,"Joplin, United States",US,2026-12-18,1,https://www.aviasales.com/search/DFW1812JLN1?marker=741311
+335,230,USD,DEN,DIK,"Dickinson, United States",US,2026-12-21,0,https://www.aviasales.com/search/DEN2112DIK1?marker=741311
+336,236,USD,MIA,SCU,"Santiago, Cuba",CU,2027-04-03,0,https://www.aviasales.com/search/MIA0304SCU1?marker=741311
+337,238,USD,LAX,MID,"Merida, Mexico",MX,2027-01-08,2,https://www.aviasales.com/search/LAX0801MID1?marker=741311
+338,239,USD,FLL,MHH,"Marsh Harbour, Bahamas",BS,2026-12-26,1,https://www.aviasales.com/search/FLL2612MHH1?marker=741311
+339,240,USD,IAD,AVP,"Wilkes-Barre, United States",US,2026-12-22,1,https://www.aviasales.com/search/IAD2212AVP1?marker=741311
+340,240,USD,ATL,FAY,"Fayetteville, United States",US,2026-12-22,2,https://www.aviasales.com/search/ATL2212FAY1?marker=741311
+341,241,USD,MIA,STO,"Stockholm, Sweden",SE,2027-02-03,1,https://www.aviasales.com/search/MIA0302STO1?marker=741311
+342,241,USD,DEN,TXK,"Texarkana, United States",US,2026-12-16,1,https://www.aviasales.com/search/DEN1612TXK1?marker=741311
+343,241,USD,DEN,SWO,"Stillwater, United States",US,2026-12-16,1,https://www.aviasales.com/search/DEN1612SWO1?marker=741311
+344,241,USD,JFK,OGS,"Ogdensburg, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612OGS1?marker=741311
+345,242,USD,DFW,PSE,"Ponce, Puerto Rico",PR,2026-12-13,1,https://www.aviasales.com/search/DFW1312PSE1?marker=741311
+346,242,USD,IAD,BJX,"Leon/Guanajuato, Mexico",MX,2026-12-28,1,https://www.aviasales.com/search/IAD2812BJX1?marker=741311
+347,242,USD,CLT,STX,"Saint Croix, U.S. Virgin Islands",VI,2027-02-17,2,https://www.aviasales.com/search/CLT1702STX1?marker=741311
+348,243,USD,LAX,LON,"London, United Kingdom",GB,2027-03-03,1,https://www.aviasales.com/search/LAX0303LON1?marker=741311
+349,243,USD,BOS,PAR,"Paris, France",FR,2027-01-12,1,https://www.aviasales.com/search/BOS1201PAR1?marker=741311
+350,243,USD,JFK,UIO,"Quito, Ecuador",EC,2027-01-20,1,https://www.aviasales.com/search/JFK2001UIO1?marker=741311
+351,244,USD,JFK,SMR,"Santa Marta, Colombia",CO,2027-01-27,3,https://www.aviasales.com/search/JFK2701SMR1?marker=741311
+352,244,USD,MIA,APF,"Naples, United States",US,2026-12-17,1,https://www.aviasales.com/search/MIA1712APF1?marker=741311
+353,247,USD,FLL,CAP,"Cap Haitien, Haiti",HT,2026-12-26,0,https://www.aviasales.com/search/FLL2612CAP1?marker=741311
+354,247,USD,ATL,AOO,"Altoona, United States",US,2026-12-15,2,https://www.aviasales.com/search/ATL1512AOO1?marker=741311
+355,247,USD,SLC,TWF,"Twin Falls, United States",US,2026-12-15,2,https://www.aviasales.com/search/SLC1512TWF1?marker=741311
+356,248,USD,LAS,RDM,"Redmond, United States",US,2026-12-31,1,https://www.aviasales.com/search/LAS3112RDM1?marker=741311
+357,248,USD,LAX,NAP,"Naples, Italy",IT,2027-04-05,1,https://www.aviasales.com/search/LAX0504NAP1?marker=741311
+358,249,USD,ORD,BPT,"Beaumont, United States",US,2026-12-18,1,https://www.aviasales.com/search/ORD1812BPT1?marker=741311
+359,250,USD,TPA,ROA,"Roanoke, United States",US,2027-05-19,2,https://www.aviasales.com/search/TPA1905ROA1?marker=741311
+360,251,USD,MCO,IAG,"Niagara Falls, United States",US,2027-02-05,2,https://www.aviasales.com/search/MCO0502IAG1?marker=741311
+361,252,USD,JFK,GND,"St. George's, Grenada",GD,2027-01-17,0,https://www.aviasales.com/search/JFK1701GND1?marker=741311
+362,252,USD,MIA,OSL,"Oslo, Norway",NO,2027-01-27,1,https://www.aviasales.com/search/MIA2701OSL1?marker=741311
+363,253,USD,JFK,ROM,"Rome, Italy",IT,2027-02-02,1,https://www.aviasales.com/search/JFK0202ROM1?marker=741311
+364,254,USD,LAS,MSO,"Missoula, United States",US,2026-12-19,1,https://www.aviasales.com/search/LAS1912MSO1?marker=741311
+365,254,USD,LAS,MSL,"Muscle Shoals, United States",US,2026-12-16,2,https://www.aviasales.com/search/LAS1612MSL1?marker=741311
+366,254,USD,DCA,YXU,"London, Canada",CA,2026-12-16,2,https://www.aviasales.com/search/DCA1612YXU1?marker=741311
+367,257,USD,ORD,BGI,"Bridgetown, Barbados",BB,2027-02-04,1,https://www.aviasales.com/search/ORD0402BGI1?marker=741311
+368,258,USD,MIA,BUE,"Buenos Aires, Argentina",AR,2026-12-28,1,https://www.aviasales.com/search/MIA2812BUE1?marker=741311
+369,259,USD,MIA,SCL,"Santiago, Chile",CL,2027-02-02,1,https://www.aviasales.com/search/MIA0202SCL1?marker=741311
+370,261,USD,MSP,GFK,"Grand Forks, United States",US,2026-12-21,1,https://www.aviasales.com/search/MSP2112GFK1?marker=741311
+371,263,USD,BNA,BLV,"Belleville, United States",US,2026-12-18,1,https://www.aviasales.com/search/BNA1812BLV1?marker=741311
+372,263,USD,PHX,HOB,"Hobbs, United States",US,2026-12-16,1,https://www.aviasales.com/search/PHX1612HOB1?marker=741311
+373,264,USD,MIA,SAO,"Sao Paulo, Brazil",BR,2027-05-25,1,https://www.aviasales.com/search/MIA2505SAO1?marker=741311
+374,265,USD,SEA,HKG,"Hong Kong, Hong Kong",HK,2027-01-20,2,https://www.aviasales.com/search/SEA2001HKG1?marker=741311
+375,266,USD,PHX,ZRH,"Zurich, Switzerland",CH,2027-05-12,1,https://www.aviasales.com/search/PHX1205ZRH1?marker=741311
+376,266,USD,LAS,MXL,"Mexicali, Mexico",MX,2026-12-16,1,https://www.aviasales.com/search/LAS1612MXL1?marker=741311
+377,268,USD,MCO,CPH,"Copenhagen, Denmark",DK,2027-03-08,1,https://www.aviasales.com/search/MCO0803CPH1?marker=741311
+378,269,USD,BOS,MAD,"Madrid, Spain",ES,2027-01-27,1,https://www.aviasales.com/search/BOS2701MAD1?marker=741311
+379,269,USD,JFK,HYA,"Hyannis, United States",US,2026-12-16,1,https://www.aviasales.com/search/JFK1612HYA1?marker=741311
+380,269,USD,DEN,CUC,"Cucuta, Colombia",CO,2027-04-01,2,https://www.aviasales.com/search/DEN0104CUC1?marker=741311
+381,270,USD,SEA,BJS,"Beijing, China",CN,2027-01-21,1,https://www.aviasales.com/search/SEA2101BJS1?marker=741311
+382,271,USD,MIA,PTY,"Panama City, Panama",PA,2027-02-04,0,https://www.aviasales.com/search/MIA0402PTY1?marker=741311
+383,273,USD,ORD,PAH,"Paducah, United States",US,2026-12-22,0,https://www.aviasales.com/search/ORD2212PAH1?marker=741311
+384,273,USD,ATL,CVN,"Clovis, United States",US,2026-12-22,1,https://www.aviasales.com/search/ATL2212CVN1?marker=741311
+385,274,USD,IAH,IWD,"Ironwood, United States",US,2026-12-22,1,https://www.aviasales.com/search/IAH2212IWD1?marker=741311
+386,275,USD,JFK,JED,"Jeddah, Saudi Arabia",SA,2027-05-28,1,https://www.aviasales.com/search/JFK2805JED1?marker=741311
+387,276,USD,MIA,CTM,"Chetumal, Mexico",MX,2026-12-15,2,https://www.aviasales.com/search/MIA1512CTM1?marker=741311
+388,276,USD,LAS,YWG,"Winnipeg, Canada",CA,2026-12-21,2,https://www.aviasales.com/search/LAS2112YWG1?marker=741311
+389,277,USD,SFO,CEB,"Cebu City, Philippines",PH,2027-02-10,1,https://www.aviasales.com/search/SFO1002CEB1?marker=741311
+390,278,USD,DCA,ORH,"Worcester, United States",US,2026-12-21,1,https://www.aviasales.com/search/DCA2112ORH1?marker=741311
+391,278,USD,MIA,XPL,"Comayagua, Honduras",HN,2026-12-22,2,https://www.aviasales.com/search/MIA2212XPL1?marker=741311
+392,279,USD,PDX,EAT,"Wenatchee, United States",US,2026-12-18,0,https://www.aviasales.com/search/PDX1812EAT1?marker=741311
+393,279,USD,MSP,BIL,"Billings, United States",US,2026-12-16,1,https://www.aviasales.com/search/MSP1612BIL1?marker=741311
+394,280,USD,PHX,VCE,"Venice, Italy",IT,2027-01-21,2,https://www.aviasales.com/search/PHX2101VCE1?marker=741311
+395,281,USD,DFW,FAI,"Fairbanks, United States",US,2027-05-01,1,https://www.aviasales.com/search/DFW0105FAI1?marker=741311
+396,283,USD,JFK,LIS,"Lisbon, Portugal",PT,2027-01-13,1,https://www.aviasales.com/search/JFK1301LIS1?marker=741311
+397,283,USD,SEA,YKM,"Yakima, United States",US,2026-12-16,0,https://www.aviasales.com/search/SEA1612YKM1?marker=741311
+398,284,USD,PHX,VIE,"Vienna, Austria",AT,2027-05-12,1,https://www.aviasales.com/search/PHX1205VIE1?marker=741311
+399,284,USD,ORD,YXJ,"Fort St John, Canada",CA,2027-01-20,3,https://www.aviasales.com/search/ORD2001YXJ1?marker=741311
+400,286,USD,JFK,MIL,"Milan, Italy",IT,2027-04-27,1,https://www.aviasales.com/search/JFK2704MIL1?marker=741311
+401,286,USD,IAD,MNL,"Manila, Philippines",PH,2027-02-16,1,https://www.aviasales.com/search/IAD1602MNL1?marker=741311
+402,286,USD,JFK,AMS,"Amsterdam, Netherlands",NL,2027-04-19,1,https://www.aviasales.com/search/JFK1904AMS1?marker=741311
+403,286,USD,SFO,BKK,"Bangkok, Thailand",TH,2027-02-10,1,https://www.aviasales.com/search/SFO1002BKK1?marker=741311
+404,286,USD,LAS,JBR,"Jonesboro, United States",US,2026-12-15,2,https://www.aviasales.com/search/LAS1512JBR1?marker=741311
+405,288,USD,DFW,UBS,"Columbus, United States",US,2026-12-15,0,https://www.aviasales.com/search/DFW1512UBS1?marker=741311
+406,288,USD,SEA,SIN,"Singapore, Singapore",SG,2027-04-16,0,https://www.aviasales.com/search/SEA1604SIN1?marker=741311
+407,291,USD,JFK,OPO,"Porto, Portugal",PT,2027-01-13,2,https://www.aviasales.com/search/JFK1301OPO1?marker=741311
+408,291,USD,PHX,CKG,"Chongqing, China",CN,2027-01-19,2,https://www.aviasales.com/search/PHX1901CKG1?marker=741311
+409,291,USD,SEA,ALW,"Walla Walla, United States",US,2026-12-21,0,https://www.aviasales.com/search/SEA2112ALW1?marker=741311
+410,292,USD,MIA,MGA,"Managua, Nicaragua",NI,2027-02-03,0,https://www.aviasales.com/search/MIA0302MGA1?marker=741311
+411,292,USD,MCO,POA,"Porto Alegre, Brazil",BR,2027-03-29,2,https://www.aviasales.com/search/MCO2903POA1?marker=741311
+412,293,USD,SEA,WAW,"Warsaw, Poland",PL,2027-01-13,2,https://www.aviasales.com/search/SEA1301WAW1?marker=741311
+413,293,USD,SEA,HRB,"Harbin, China",CN,2027-01-21,2,https://www.aviasales.com/search/SEA2101HRB1?marker=741311
+414,294,USD,IAD,PKB,"Parkersburg, United States",US,2026-12-21,2,https://www.aviasales.com/search/IAD2112PKB1?marker=741311
+415,295,USD,IAD,IST,"Istanbul, Turkiye",TR,2027-01-20,2,https://www.aviasales.com/search/IAD2001IST1?marker=741311
+416,296,USD,PHL,MKG,"Muskegon, United States",US,2026-12-16,2,https://www.aviasales.com/search/PHL1612MKG1?marker=741311
+417,297,USD,BOS,BRU,"Brussels, Belgium",BE,2027-01-19,2,https://www.aviasales.com/search/BOS1901BRU1?marker=741311
+418,297,USD,IAD,RBA,"Rabat, Morocco",MA,2027-05-06,2,https://www.aviasales.com/search/IAD0605RBA1?marker=741311
+419,298,USD,IAH,CAI,"Cairo, Egypt",EG,2027-03-14,1,https://www.aviasales.com/search/IAH1403CAI1?marker=741311
+420,298,USD,MIA,VNO,"Vilnius, Lithuania",LT,2027-02-25,1,https://www.aviasales.com/search/MIA2502VNO1?marker=741311
+421,299,USD,SLC,HRO,"Harrison, United States",US,2026-12-15,2,https://www.aviasales.com/search/SLC1512HRO1?marker=741311
+422,300,USD,JFK,DXB,"Dubai, United Arab Emirates",AE,2027-03-28,1,https://www.aviasales.com/search/JFK2803DXB1?marker=741311
+423,302,USD,IAD,RIX,"Riga, Latvia",LV,2027-01-20,2,https://www.aviasales.com/search/IAD2001RIX1?marker=741311
+424,302,USD,JFK,SBH,"Saint Barthelemy, Guadeloupe",GP,2026-12-14,1,https://www.aviasales.com/search/JFK1412SBH1?marker=741311
+425,303,USD,ORD,PRG,"Prague, Czech Republic",CZ,2027-03-02,4,https://www.aviasales.com/search/ORD0203PRG1?marker=741311
+426,303,USD,ORD,HDN,"Hayden, United States",US,2027-01-04,0,https://www.aviasales.com/search/ORD0401HDN1?marker=741311
+427,304,USD,ORD,BCN,"Barcelona, Spain",ES,2027-01-17,2,https://www.aviasales.com/search/ORD1701BCN1?marker=741311
+428,304,USD,FLL,YQB,"Quebec, Canada",CA,2026-12-22,1,https://www.aviasales.com/search/FLL2212YQB1?marker=741311
+429,305,USD,SEA,BUH,"Bucharest, Romania",RO,2027-01-27,2,https://www.aviasales.com/search/SEA2701BUH1?marker=741311
+430,305,USD,BNA,ILE,"Killeen, United States",US,2026-12-22,1,https://www.aviasales.com/search/BNA2212ILE1?marker=741311
+431,306,USD,LAS,MKL,"Jackson, United States",US,2026-12-22,1,https://www.aviasales.com/search/LAS2212MKL1?marker=741311
+432,307,USD,ORD,YKF,"Kitchener, Canada",CA,2026-12-17,2,https://www.aviasales.com/search/ORD1712YKF1?marker=741311
+433,309,USD,MIA,AGP,"Malaga, Spain",ES,2027-01-18,1,https://www.aviasales.com/search/MIA1801AGP1?marker=741311
+434,310,USD,ORD,SHA,"Shanghai, China",CN,2027-04-26,1,https://www.aviasales.com/search/ORD2604SHA1?marker=741311
+435,310,USD,LAX,DUS,"Dusseldorf, Germany",DE,2027-02-07,1,https://www.aviasales.com/search/LAX0702DUS1?marker=741311
+436,311,USD,BOS,YGK,"Kingston, Canada",CA,2026-12-22,1,https://www.aviasales.com/search/BOS2212YGK1?marker=741311
+437,312,USD,LAX,CUU,"Chihuahua, Mexico",MX,2026-12-21,1,https://www.aviasales.com/search/LAX2112CUU1?marker=741311
+438,312,USD,SEA,RMO,"Chisinau, Moldova",MD,2027-01-27,2,https://www.aviasales.com/search/SEA2701RMO1?marker=741311
+439,312,USD,MIA,OGL,"Georgetown, Guyana",GY,2027-03-16,1,https://www.aviasales.com/search/MIA1603OGL1?marker=741311
+440,314,USD,MCO,RIO,"Rio de Janeiro, Brazil",BR,2027-01-20,1,https://www.aviasales.com/search/MCO2001RIO1?marker=741311
+441,314,USD,JFK,TIA,"Tirana, Albania",AL,2027-01-17,2,https://www.aviasales.com/search/JFK1701TIA1?marker=741311
+442,314,USD,JFK,SEL,"Seoul, South Korea",KR,2027-03-16,1,https://www.aviasales.com/search/JFK1603SEL1?marker=741311
+443,314,USD,JFK,BUD,"Budapest, Hungary",HU,2027-05-11,2,https://www.aviasales.com/search/JFK1105BUD1?marker=741311
+444,314,USD,RDU,CMN,"Casablanca, Morocco",MA,2027-01-18,3,https://www.aviasales.com/search/RDU1801CMN1?marker=741311
+445,315,USD,IAD,ATH,"Athens, Greece",GR,2027-01-20,3,https://www.aviasales.com/search/IAD2001ATH1?marker=741311
+446,317,USD,JFK,FRA,"Frankfurt, Germany",DE,2027-02-17,2,https://www.aviasales.com/search/JFK1702FRA1?marker=741311
+447,317,USD,JFK,MLA,"Malta, Malta",MT,2027-02-28,2,https://www.aviasales.com/search/JFK2802MLA1?marker=741311
+448,319,USD,FLL,POP,"Puerto Plata, Dominican Republic",DO,2026-12-17,1,https://www.aviasales.com/search/FLL1712POP1?marker=741311
+449,319,USD,ORD,KRK,"Krakow, Poland",PL,2027-03-03,2,https://www.aviasales.com/search/ORD0303KRK1?marker=741311
+450,320,USD,ORD,GVA,"Geneva, Switzerland",CH,2027-02-10,1,https://www.aviasales.com/search/ORD1002GVA1?marker=741311
+451,320,USD,DEN,SGN,"Ho Chi Minh City, Vietnam",VN,2027-01-13,2,https://www.aviasales.com/search/DEN1301SGN1?marker=741311
+452,320,USD,TPA,SUN,"Sun Valley, United States",US,2026-12-18,1,https://www.aviasales.com/search/TPA1812SUN1?marker=741311
+453,321,USD,JFK,MAN,"Manchester, United Kingdom",GB,2027-01-11,2,https://www.aviasales.com/search/JFK1101MAN1?marker=741311
+454,321,USD,LAX,MUC,"Munich, Germany",DE,2027-02-16,1,https://www.aviasales.com/search/LAX1602MUC1?marker=741311
+455,322,USD,JFK,EVN,"Yerevan, Armenia",AM,2027-01-26,2,https://www.aviasales.com/search/JFK2601EVN1?marker=741311
+456,322,USD,LAX,BER,"Berlin, Germany",DE,2027-05-04,1,https://www.aviasales.com/search/LAX0405BER1?marker=741311
+457,323,USD,JFK,CGN,"Cologne, Germany",DE,2027-01-20,2,https://www.aviasales.com/search/JFK2001CGN1?marker=741311
+458,323,USD,FLL,BHZ,"Belo Horizonte, Brazil",BR,2027-03-02,1,https://www.aviasales.com/search/FLL0203BHZ1?marker=741311
+459,323,USD,IAH,CUL,"Culiacan, Mexico",MX,2026-12-21,1,https://www.aviasales.com/search/IAH2112CUL1?marker=741311
+460,324,USD,JFK,NCE,"Nice, France",FR,2027-02-10,1,https://www.aviasales.com/search/JFK1002NCE1?marker=741311
+461,324,USD,MIA,BIO,"Bilbao, Spain",ES,2027-01-10,1,https://www.aviasales.com/search/MIA1001BIO1?marker=741311
+462,324,USD,MIA,BEL,"Belem, Brazil",BR,2027-03-06,2,https://www.aviasales.com/search/MIA0603BEL1?marker=741311
+463,327,USD,SFO,PPT,"Papeete, French Polynesia",PF,2026-12-25,0,https://www.aviasales.com/search/SFO2512PPT1?marker=741311
+464,329,USD,SFO,PUW,"Pullman, United States",US,2026-12-18,1,https://www.aviasales.com/search/SFO1812PUW1?marker=741311
+465,330,USD,JFK,RAK,"Marrakech, Morocco",MA,2027-02-06,2,https://www.aviasales.com/search/JFK0602RAK1?marker=741311
+466,330,USD,BOS,EAP,"Basel, Switzerland",CH,2027-02-22,3,https://www.aviasales.com/search/BOS2202EAP1?marker=741311
+467,330,USD,LAX,ACT,"Waco, United States",US,2026-12-17,1,https://www.aviasales.com/search/LAX1712ACT1?marker=741311
+468,331,USD,JFK,BEG,"Belgrade, Serbia",RS,2027-01-31,2,https://www.aviasales.com/search/JFK3101BEG1?marker=741311
+469,331,USD,SEA,JKT,"Jakarta, Indonesia",ID,2027-04-27,1,https://www.aviasales.com/search/SEA2704JKT1?marker=741311
+470,332,USD,SFO,TYO,"Tokyo, Japan",JP,2027-02-01,0,https://www.aviasales.com/search/SFO0102TYO1?marker=741311
+471,332,USD,IAD,BAK,"Baku, Azerbaijan",AZ,2027-01-20,3,https://www.aviasales.com/search/IAD2001BAK1?marker=741311
+472,332,USD,MIA,PMV,"Porlamar, Venezuela",VE,2027-02-09,1,https://www.aviasales.com/search/MIA0902PMV1?marker=741311
+473,334,USD,JFK,SOF,"Sofia, Bulgaria",BG,2027-01-08,1,https://www.aviasales.com/search/JFK0801SOF1?marker=741311
+474,335,USD,LAX,WRO,"Wroclaw, Poland",PL,2027-02-17,2,https://www.aviasales.com/search/LAX1702WRO1?marker=741311
+475,336,USD,SEA,HKT,"Phuket, Thailand",TH,2027-04-04,1,https://www.aviasales.com/search/SEA0404HKT1?marker=741311
+476,336,USD,JFK,SSH,"Sharm el Sheikh, Egypt",EG,2027-01-17,2,https://www.aviasales.com/search/JFK1701SSH1?marker=741311
+477,336,USD,PHL,PHF,"Newport News, United States",US,2026-12-16,1,https://www.aviasales.com/search/PHL1612PHF1?marker=741311
+478,336,USD,DEN,TEX,"Telluride, United States",US,2026-12-22,0,https://www.aviasales.com/search/DEN2212TEX1?marker=741311
+479,337,USD,JFK,AYT,"Antalya, Turkiye",TR,2027-04-11,2,https://www.aviasales.com/search/JFK1104AYT1?marker=741311
+480,338,USD,LAX,SYD,"Sydney, Australia",AU,2027-05-28,1,https://www.aviasales.com/search/LAX2805SYD1?marker=741311
+481,338,USD,SFO,DEL,"New Delhi, India",IN,2027-02-24,1,https://www.aviasales.com/search/SFO2402DEL1?marker=741311
+482,339,USD,DTW,CKB,"Clarksburg, United States",US,2026-12-17,1,https://www.aviasales.com/search/DTW1712CKB1?marker=741311
+483,339,USD,PHX,OGD,"Ogden, United States",US,2026-12-16,2,https://www.aviasales.com/search/PHX1612OGD1?marker=741311
+484,339,USD,IAH,CME,"Ciudad Del Carmen, Mexico",MX,2026-12-15,2,https://www.aviasales.com/search/IAH1512CME1?marker=741311
+485,339,USD,RDU,MGW,"Morgantown, United States",US,2026-12-18,2,https://www.aviasales.com/search/RDU1812MGW1?marker=741311
+486,340,USD,SLC,BTM,"Butte, United States",US,2026-12-18,1,https://www.aviasales.com/search/SLC1812BTM1?marker=741311
+487,342,USD,JFK,BOM,"Mumbai, India",IN,2027-04-22,1,https://www.aviasales.com/search/JFK2204BOM1?marker=741311
+488,342,USD,PDX,VAR,"Varna, Bulgaria",BG,2027-01-11,3,https://www.aviasales.com/search/PDX1101VAR1?marker=741311
+489,342,USD,SEA,GTF,"Great Falls, United States",US,2026-12-22,0,https://www.aviasales.com/search/SEA2212GTF1?marker=741311
+490,344,USD,LAS,ALC,"Alicante, Spain",ES,2027-01-14,2,https://www.aviasales.com/search/LAS1401ALC1?marker=741311
+491,344,USD,BNA,PDT,"Pendleton, United States",US,2026-12-22,2,https://www.aviasales.com/search/BNA2212PDT1?marker=741311
+492,345,USD,MCO,TGZ,"Tuxtla Gutierrez, Mexico",MX,2026-12-15,2,https://www.aviasales.com/search/MCO1512TGZ1?marker=741311
+493,346,USD,PHL,FLO,"Florence, United States",US,2026-12-16,2,https://www.aviasales.com/search/PHL1612FLO1?marker=741311
+494,348,USD,DFW,FMN,"Farmington, United States",US,2026-12-15,1,https://www.aviasales.com/search/DFW1512FMN1?marker=741311
+495,348,USD,JFK,BAQ,"Barranquilla, Colombia",CO,2026-12-13,1,https://www.aviasales.com/search/JFK1312BAQ1?marker=741311
+496,348,USD,SFO,EDI,"Edinburgh, United Kingdom",GB,2027-02-02,2,https://www.aviasales.com/search/SFO0202EDI1?marker=741311
+497,348,USD,PHX,CSX,"Changsha, China",CN,2027-01-19,2,https://www.aviasales.com/search/PHX1901CSX1?marker=741311
+498,348,USD,ATL,BIM,"Bimini, Bahamas",BS,2027-03-09,2,https://www.aviasales.com/search/ATL0903BIM1?marker=741311
+499,348,USD,PHX,SUX,"Sioux City, United States",US,2026-12-16,1,https://www.aviasales.com/search/PHX1612SUX1?marker=741311
+500,350,USD,LAX,PNH,"Phnom Penh, Cambodia",KH,2027-03-01,1,https://www.aviasales.com/search/LAX0103PNH1?marker=741311
+501,350,USD,MIA,BRC,"San Carlos de Bariloche, Argentina",AR,2026-12-31,1,https://www.aviasales.com/search/MIA3112BRC1?marker=741311
+502,351,USD,JFK,TLL,"Tallinn, Estonia",EE,2027-04-25,1,https://www.aviasales.com/search/JFK2504TLL1?marker=741311
+503,352,USD,JFK,DOH,"Doha, Qatar",QA,2027-01-19,1,https://www.aviasales.com/search/JFK1901DOH1?marker=741311
+504,352,USD,JFK,TCI,"Tenerife, Spain",ES,2027-01-09,1,https://www.aviasales.com/search/JFK0901TCI1?marker=741311
+505,352,USD,JFK,EAS,"San Sebastian, Spain",ES,2027-01-12,2,https://www.aviasales.com/search/JFK1201EAS1?marker=741311
+506,353,USD,JFK,CWL,"Cardiff, United Kingdom",GB,2027-03-05,1,https://www.aviasales.com/search/JFK0503CWL1?marker=741311
+507,353,USD,JFK,LCA,"Larnaca, Cyprus",CY,2027-01-14,1,https://www.aviasales.com/search/JFK1401LCA1?marker=741311
+508,353,USD,ATL,DOM,"Dominica, Dominica",DM,2027-03-10,2,https://www.aviasales.com/search/ATL1003DOM1?marker=741311
+509,353,USD,MIA,VIX,"Vitoria, Brazil",BR,2026-12-30,3,https://www.aviasales.com/search/MIA3012VIX1?marker=741311
+510,355,USD,DFW,LOS,"Lagos, Nigeria",NG,2027-02-28,1,https://www.aviasales.com/search/DFW2802LOS1?marker=741311
+511,355,USD,SFO,WUH,"Wuhan, China",CN,2027-01-04,1,https://www.aviasales.com/search/SFO0401WUH1?marker=741311
+512,356,USD,ORD,ART,"Watertown, United States",US,2026-12-22,1,https://www.aviasales.com/search/ORD2212ART1?marker=741311
+513,356,USD,BOS,HAM,"Hamburg, Germany",DE,2027-01-30,2,https://www.aviasales.com/search/BOS3001HAM1?marker=741311
+514,356,USD,MSP,YQT,"Thunder Bay, Canada",CA,2026-12-15,3,https://www.aviasales.com/search/MSP1512YQT1?marker=741311
+515,358,USD,JFK,BSB,"Brasilia, Brazil",BR,2027-02-03,1,https://www.aviasales.com/search/JFK0302BSB1?marker=741311
+516,358,USD,FLL,CCS,"Caracas, Venezuela",VE,2027-02-13,2,https://www.aviasales.com/search/FLL1302CCS1?marker=741311
+517,360,USD,JFK,PMF,"Parma, Italy",IT,2027-01-06,1,https://www.aviasales.com/search/JFK0601PMF1?marker=741311
+518,360,USD,PHX,CUR,"Curacao, Curaçao",CW,2027-04-10,2,https://www.aviasales.com/search/PHX1004CUR1?marker=741311
+519,361,USD,JFK,MRS,"Marseille, France",FR,2027-01-10,2,https://www.aviasales.com/search/JFK1001MRS1?marker=741311
+520,361,USD,IAD,SKP,"Skopje, North Macedonia",MK,2027-02-07,2,https://www.aviasales.com/search/IAD0702SKP1?marker=741311
+521,362,USD,SEA,TBS,"Tbilisi, Georgia",GE,2027-02-02,3,https://www.aviasales.com/search/SEA0202TBS1?marker=741311
+522,362,USD,MIA,MVD,"Montevideo, Uruguay",UY,2027-01-18,1,https://www.aviasales.com/search/MIA1801MVD1?marker=741311
+523,362,USD,LAX,DVO,"Davao City, Philippines",PH,2027-02-23,2,https://www.aviasales.com/search/LAX2302DVO1?marker=741311
+524,362,USD,MIA,TAP,"Tapachula, Mexico",MX,2026-12-24,2,https://www.aviasales.com/search/MIA2412TAP1?marker=741311
+525,362,USD,SFO,BAV,"Baotou, China",CN,2027-01-04,1,https://www.aviasales.com/search/SFO0401BAV1?marker=741311
+526,362,USD,SFO,DSN,"Ordos/Dongsheng, China",CN,2027-01-04,1,https://www.aviasales.com/search/SFO0401DSN1?marker=741311
+527,363,USD,JFK,SHJ,"Sharjah, United Arab Emirates",AE,2027-03-04,1,https://www.aviasales.com/search/JFK0403SHJ1?marker=741311
+528,363,USD,JFK,SZG,"Salzburg, Austria",AT,2027-01-06,1,https://www.aviasales.com/search/JFK0601SZG1?marker=741311
+529,363,USD,SEA,KUL,"Kuala Lumpur, Malaysia",MY,2027-02-24,1,https://www.aviasales.com/search/SEA2402KUL1?marker=741311
+530,364,USD,DFW,SLN,"Salina, United States",US,2026-12-16,1,https://www.aviasales.com/search/DFW1612SLN1?marker=741311
+531,364,USD,ORD,MBS,"Saginaw, United States",US,2026-12-21,0,https://www.aviasales.com/search/ORD2112MBS1?marker=741311
+532,364,USD,JFK,NCL,"Newcastle, United Kingdom",GB,2027-01-05,3,https://www.aviasales.com/search/JFK0501NCL1?marker=741311
+533,364,USD,JFK,LYS,"Lyon, France",FR,2027-01-08,1,https://www.aviasales.com/search/JFK0801LYS1?marker=741311
+534,364,USD,JFK,TRN,"Turin, Italy",IT,2027-01-19,2,https://www.aviasales.com/search/JFK1901TRN1?marker=741311
+535,364,USD,BOS,LAF,"Lafayette, United States",US,2026-12-22,2,https://www.aviasales.com/search/BOS2212LAF1?marker=741311
+536,364,USD,BOS,HEL,"Helsinki, Finland",FI,2027-02-10,2,https://www.aviasales.com/search/BOS1002HEL1?marker=741311
+537,364,USD,DEN,EAR,"Kearney, United States",US,2026-12-22,0,https://www.aviasales.com/search/DEN2212EAR1?marker=741311
+538,365,USD,SFO,DPS,"Denpasar (Bali), Indonesia",ID,2027-03-18,1,https://www.aviasales.com/search/SFO1803DPS1?marker=741311
+539,365,USD,SFO,SIA,"Xian, China",CN,2027-01-04,1,https://www.aviasales.com/search/SFO0401SIA1?marker=741311
+540,367,USD,JFK,REK,"Reykjavik, Iceland",IS,2027-03-05,1,https://www.aviasales.com/search/JFK0503REK1?marker=741311
+541,367,USD,BOS,RAI,"Praia, Cape Verde",CV,2027-02-28,1,https://www.aviasales.com/search/BOS2802RAI1?marker=741311
+542,367,USD,ATL,HUX,"Huatulco, Mexico",MX,2026-12-27,2,https://www.aviasales.com/search/ATL2712HUX1?marker=741311
+543,368,USD,JFK,TPE,"Taipei, Taiwan",TW,2027-02-28,1,https://www.aviasales.com/search/JFK2802TPE1?marker=741311
+544,368,USD,IAD,GLA,"Glasgow, United Kingdom",GB,2027-02-13,3,https://www.aviasales.com/search/IAD1302GLA1?marker=741311
+545,368,USD,LAS,BIH,"Bishop, United States",US,2026-12-17,1,https://www.aviasales.com/search/LAS1712BIH1?marker=741311
+546,369,USD,BOS,YQU,"Grande Prairie, Canada",CA,2027-05-18,2,https://www.aviasales.com/search/BOS1805YQU1?marker=741311
+547,371,USD,LAS,GCC,"Gillette, United States",US,2026-12-19,1,https://www.aviasales.com/search/LAS1912GCC1?marker=741311
+548,371,USD,JFK,FNC,"Funchal, Portugal",PT,2026-12-31,1,https://www.aviasales.com/search/JFK3112FNC1?marker=741311
+549,371,USD,SAN,SJT,"San Angelo, United States",US,2026-12-18,1,https://www.aviasales.com/search/SAN1812SJT1?marker=741311
+550,372,USD,LAX,HAN,"Hanoi, Vietnam",VN,2027-02-04,1,https://www.aviasales.com/search/LAX0402HAN1?marker=741311
+551,372,USD,JFK,FDF,"Fort-de-France, Martinique",MQ,2027-01-02,1,https://www.aviasales.com/search/JFK0201FDF1?marker=741311
+552,372,USD,JFK,GOI,"Goa, India",IN,2027-02-04,2,https://www.aviasales.com/search/JFK0402GOI1?marker=741311
+553,372,USD,SFO,GDN,"Gdansk, Poland",PL,2027-05-12,2,https://www.aviasales.com/search/SFO1205GDN1?marker=741311
+554,373,USD,JFK,ACK,"Nantucket, United States",US,2027-05-13,0,https://www.aviasales.com/search/JFK1305ACK1?marker=741311
+555,373,USD,JFK,PBC,"Puebla, Mexico",MX,2026-12-24,1,https://www.aviasales.com/search/JFK2412PBC1?marker=741311
+556,373,USD,MIA,ANU,"Saint John's, Antigua and Barbuda",AG,2026-12-16,1,https://www.aviasales.com/search/MIA1612ANU1?marker=741311
+557,375,USD,JFK,LDE,"Lourdes, France",FR,2027-03-11,2,https://www.aviasales.com/search/JFK1103LDE1?marker=741311
+558,376,USD,MSP,GRB,"Green Bay, United States",US,2026-12-16,1,https://www.aviasales.com/search/MSP1612GRB1?marker=741311
+559,377,USD,JFK,BTS,"Bratislava, Slovakia",SK,2027-02-26,1,https://www.aviasales.com/search/JFK2602BTS1?marker=741311
+560,377,USD,LAX,KUT,"Kutaisi, Georgia",GE,2027-01-14,3,https://www.aviasales.com/search/LAX1401KUT1?marker=741311
+561,377,USD,PHX,MAZ,"Mayaguez, Puerto Rico",PR,2026-12-22,2,https://www.aviasales.com/search/PHX2212MAZ1?marker=741311
+562,377,USD,MIA,CUE,"Cuenca, Ecuador",EC,2026-12-15,2,https://www.aviasales.com/search/MIA1512CUE1?marker=741311
+563,378,USD,JFK,PBM,"Paramaribo, Suriname",SR,2027-01-26,1,https://www.aviasales.com/search/JFK2601PBM1?marker=741311
+564,378,USD,JFK,RMU,"Murcia, Spain",ES,2027-01-10,2,https://www.aviasales.com/search/JFK1001RMU1?marker=741311
+565,379,USD,BOS,VLC,"Valencia, Spain",ES,2027-04-19,2,https://www.aviasales.com/search/BOS1904VLC1?marker=741311
+566,380,USD,JFK,AMD,"Ahmedabad, India",IN,2027-02-02,2,https://www.aviasales.com/search/JFK0202AMD1?marker=741311
+567,380,USD,JFK,FEZ,"Fez, Morocco",MA,2027-01-09,2,https://www.aviasales.com/search/JFK0901FEZ1?marker=741311
+568,381,USD,JFK,ALA,"Almaty, Kazakhstan",KZ,2027-04-26,1,https://www.aviasales.com/search/JFK2604ALA1?marker=741311
+569,381,USD,LAX,SPK,"Sapporo, Japan",JP,2027-02-22,2,https://www.aviasales.com/search/LAX2202SPK1?marker=741311
+570,381,USD,MIA,SRZ,"Santa Cruz, Bolivia",BO,2027-01-31,1,https://www.aviasales.com/search/MIA3101SRZ1?marker=741311
+571,381,USD,MIA,GYN,"Goiania, Brazil",BR,2026-12-24,2,https://www.aviasales.com/search/MIA2412GYN1?marker=741311
+572,384,USD,JFK,AGH,"Angelholm/Helsingborg, Sweden",SE,2027-02-08,3,https://www.aviasales.com/search/JFK0802AGH1?marker=741311
+573,384,USD,FLL,AZS,"El Catey, Dominican Republic",DO,2027-02-05,1,https://www.aviasales.com/search/FLL0502AZS1?marker=741311
+574,386,USD,LAX,YLW,"Kelowna, Canada",CA,2026-12-22,1,https://www.aviasales.com/search/LAX2212YLW1?marker=741311
+575,387,USD,SFO,MMA,"Malmo, Sweden",SE,2027-04-06,2,https://www.aviasales.com/search/SFO0604MMA1?marker=741311
+576,388,USD,DFW,MED,"Medina, Saudi Arabia",SA,2027-02-27,2,https://www.aviasales.com/search/DFW2702MED1?marker=741311
+577,391,USD,JFK,PMI,"Palma, Spain",ES,2027-01-13,3,https://www.aviasales.com/search/JFK1301PMI1?marker=741311
+578,391,USD,LAX,TGD,"Podgorica, Montenegro",ME,2027-04-27,2,https://www.aviasales.com/search/LAX2704TGD1?marker=741311
+579,392,USD,JFK,KHI,"Karachi, Pakistan",PK,2027-01-28,1,https://www.aviasales.com/search/JFK2801KHI1?marker=741311
+580,392,USD,JFK,HRG,"Hurghada, Egypt",EG,2027-01-29,3,https://www.aviasales.com/search/JFK2901HRG1?marker=741311
+581,392,USD,IAD,IZM,"Izmir, Turkiye",TR,2027-01-11,3,https://www.aviasales.com/search/IAD1101IZM1?marker=741311
+582,393,USD,JFK,PRN,"Pristina, Kosovo",XK,2027-01-30,1,https://www.aviasales.com/search/JFK3001PRN1?marker=741311
+583,394,USD,LAX,CAN,"Guangzhou, China",CN,2027-01-17,1,https://www.aviasales.com/search/LAX1701CAN1?marker=741311
+584,394,USD,JFK,BRI,"Bari, Italy",IT,2027-03-28,3,https://www.aviasales.com/search/JFK2803BRI1?marker=741311
+585,394,USD,JFK,CMF,"Chambery, France",FR,2027-01-06,1,https://www.aviasales.com/search/JFK0601CMF1?marker=741311
+586,397,USD,JFK,BGO,"Bergen, Norway",NO,2027-01-09,2,https://www.aviasales.com/search/JFK0901BGO1?marker=741311
+587,397,USD,LAX,COR,"Cordoba, Argentina",AR,2027-01-18,3,https://www.aviasales.com/search/LAX1801COR1?marker=741311
+588,397,USD,LAX,NKG,"Nanjing, China",CN,2027-03-07,1,https://www.aviasales.com/search/LAX0703NKG1?marker=741311
+589,399,USD,LAX,HFE,"Hefei, China",CN,2027-03-07,1,https://www.aviasales.com/search/LAX0703HFE1?marker=741311
+590,399,USD,AUS,DEC,"Decatur, United States",US,2026-12-18,1,https://www.aviasales.com/search/AUS1812DEC1?marker=741311
+591,400,USD,ORD,DLH,"Duluth, United States",US,2026-12-22,0,https://www.aviasales.com/search/ORD2212DLH1?marker=741311
+592,401,USD,MIA,AXA,"Anguilla, Anguilla",AI,2027-02-03,0,https://www.aviasales.com/search/MIA0302AXA1?marker=741311
+593,402,USD,SFO,VER,"Veracruz, Mexico",MX,2026-12-13,2,https://www.aviasales.com/search/SFO1312VER1?marker=741311
+594,403,USD,IAD,BHX,"Birmingham, United Kingdom",GB,2026-12-12,2,https://www.aviasales.com/search/IAD1212BHX1?marker=741311
+595,405,USD,JFK,LXR,"Luxor, Egypt",EG,2027-01-09,2,https://www.aviasales.com/search/JFK0901LXR1?marker=741311
+596,405,USD,LAX,NAN,"Nadi, Fiji",FJ,2027-03-24,0,https://www.aviasales.com/search/LAX2403NAN1?marker=741311
+597,406,USD,JFK,NUE,"Nuremberg, Germany",DE,2027-01-13,1,https://www.aviasales.com/search/JFK1301NUE1?marker=741311
+598,406,USD,JFK,YYT,"St. John's, Canada",CA,2027-01-07,3,https://www.aviasales.com/search/JFK0701YYT1?marker=741311
+599,408,USD,LAX,TOS,"Tromso, Norway",NO,2027-02-18,2,https://www.aviasales.com/search/LAX1802TOS1?marker=741311
+600,411,USD,LAX,OSA,"Osaka, Japan",JP,2027-01-06,1,https://www.aviasales.com/search/LAX0601OSA1?marker=741311
+601,412,USD,JFK,INN,"Innsbruck, Austria",AT,2027-01-06,1,https://www.aviasales.com/search/JFK0601INN1?marker=741311
+602,412,USD,LAX,CTU,"Chengdu, China",CN,2027-03-07,1,https://www.aviasales.com/search/LAX0703CTU1?marker=741311
+603,415,USD,MCO,MDZ,"Mendoza, Argentina",AR,2027-01-20,3,https://www.aviasales.com/search/MCO2001MDZ1?marker=741311
+604,416,USD,SEA,BSZ,"Bishkek, Kyrgyzstan",KG,2027-01-31,3,https://www.aviasales.com/search/SEA3101BSZ1?marker=741311
+605,416,USD,LAX,HAK,"Haikou, China",CN,2026-12-30,1,https://www.aviasales.com/search/LAX3012HAK1?marker=741311
+606,417,USD,ORD,RGN,"Yangon, Myanmar",MM,2027-01-28,2,https://www.aviasales.com/search/ORD2801RGN1?marker=741311
+607,417,USD,LAX,SUB,"Surabaya, Indonesia",ID,2027-02-19,2,https://www.aviasales.com/search/LAX1902SUB1?marker=741311
+608,418,USD,ATL,RIW,"Riverton, United States",US,2026-12-15,1,https://www.aviasales.com/search/ATL1512RIW1?marker=741311
+609,420,USD,JFK,CMB,"Colombo, Sri Lanka",LK,2027-01-15,1,https://www.aviasales.com/search/JFK1501CMB1?marker=741311
+610,420,USD,JFK,TIV,"Tivat, Montenegro",ME,2027-03-01,3,https://www.aviasales.com/search/JFK0103TIV1?marker=741311
+611,421,USD,IAD,PGV,"Greenville, United States",US,2026-12-16,1,https://www.aviasales.com/search/IAD1612PGV1?marker=741311
+612,422,USD,JFK,EWB,"New Bedford, United States",US,2026-12-17,1,https://www.aviasales.com/search/JFK1712EWB1?marker=741311
+613,423,USD,JFK,MEC,"Manta, Ecuador",EC,2026-12-26,2,https://www.aviasales.com/search/JFK2612MEC1?marker=741311
+614,423,USD,LAX,YKA,"Kamloops, Canada",CA,2026-12-16,3,https://www.aviasales.com/search/LAX1612YKA1?marker=741311
+615,424,USD,JFK,HYD,"Hyderabad, India",IN,2027-05-28,1,https://www.aviasales.com/search/JFK2805HYD1?marker=741311
+616,424,USD,MIA,BZG,"Bydgoszcz, Poland",PL,2027-03-11,2,https://www.aviasales.com/search/MIA1103BZG1?marker=741311
+617,425,USD,JFK,ISB,"Islamabad, Pakistan",PK,2027-02-28,1,https://www.aviasales.com/search/JFK2802ISB1?marker=741311
+618,425,USD,LAX,PQC,"Phu Quoc, Vietnam",VN,2027-03-22,2,https://www.aviasales.com/search/LAX2203PQC1?marker=741311
+619,425,USD,SEA,RDD,"Redding, United States",US,2026-12-12,0,https://www.aviasales.com/search/SEA1212RDD1?marker=741311
+620,426,USD,IAD,TAS,"Tashkent, Uzbekistan",UZ,2027-01-19,1,https://www.aviasales.com/search/IAD1901TAS1?marker=741311
+621,428,USD,DFW,SLW,"Saltillo, Mexico",MX,2026-12-17,1,https://www.aviasales.com/search/DFW1712SLW1?marker=741311
+622,430,USD,LAX,AKL,"Auckland, New Zealand",NZ,2027-01-25,1,https://www.aviasales.com/search/LAX2501AKL1?marker=741311
+623,430,USD,JFK,DKR,"Dakar, Senegal",SN,2027-02-20,1,https://www.aviasales.com/search/JFK2002DKR1?marker=741311
+624,431,USD,LAX,NGO,"Nagoya, Japan",JP,2027-03-05,1,https://www.aviasales.com/search/LAX0503NGO1?marker=741311
+625,432,USD,SFO,YXX,"Abbotsford, Canada",CA,2026-12-18,3,https://www.aviasales.com/search/SFO1812YXX1?marker=741311
+626,435,USD,ORD,YZR,"Sarnia, Canada",CA,2026-12-19,1,https://www.aviasales.com/search/ORD1912YZR1?marker=741311
+627,436,USD,LAX,RVN,"Rovaniemi, Finland",FI,2027-02-19,3,https://www.aviasales.com/search/LAX1902RVN1?marker=741311
+628,438,USD,JFK,KTM,"Kathmandu, Nepal",NP,2027-02-02,1,https://www.aviasales.com/search/JFK0202KTM1?marker=741311
+629,440,USD,JFK,ABJ,"Abidjan, Ivory Coast",CI,2026-12-31,1,https://www.aviasales.com/search/JFK3112ABJ1?marker=741311
+630,440,USD,JFK,DAC,"Dhaka, Bangladesh",BD,2027-02-04,2,https://www.aviasales.com/search/JFK0402DAC1?marker=741311
+631,440,USD,LAX,DLC,"Dalian, China",CN,2027-01-22,1,https://www.aviasales.com/search/LAX2201DLC1?marker=741311
+632,441,USD,JFK,FDH,"Friedrichshafen, Germany",DE,2027-01-06,1,https://www.aviasales.com/search/JFK0601FDH1?marker=741311
+633,441,USD,JFK,MLE,"Male, Maldives",MV,2027-02-08,1,https://www.aviasales.com/search/JFK0802MLE1?marker=741311
+634,442,USD,LAX,MEL,"Melbourne, Australia",AU,2027-03-31,1,https://www.aviasales.com/search/LAX3103MEL1?marker=741311
+635,442,USD,LAX,NHA,"Nha Trang, Vietnam",VN,2027-01-19,2,https://www.aviasales.com/search/LAX1901NHA1?marker=741311
+636,442,USD,FLL,DAV,"David, Panama",PA,2026-12-18,1,https://www.aviasales.com/search/FLL1812DAV1?marker=741311
+637,445,USD,MIA,FLN,"Florianopolis, Brazil",BR,2027-03-19,1,https://www.aviasales.com/search/MIA1903FLN1?marker=741311
+638,445,USD,ORD,ANK,"Ankara, Turkiye",TR,2027-01-02,3,https://www.aviasales.com/search/ORD0201ANK1?marker=741311
+639,445,USD,SEA,YPW,"Powell River, Canada",CA,2026-12-18,1,https://www.aviasales.com/search/SEA1812YPW1?marker=741311
+640,447,USD,JFK,DBV,"Dubrovnik, Croatia",HR,2027-05-28,1,https://www.aviasales.com/search/JFK2805DBV1?marker=741311
+641,448,USD,LAX,SYX,"Sanya, China",CN,2027-01-25,1,https://www.aviasales.com/search/LAX2501SYX1?marker=741311
+642,450,USD,JFK,AUH,"Abu Dhabi, United Arab Emirates",AE,2027-05-16,1,https://www.aviasales.com/search/JFK1605AUH1?marker=741311
+643,450,USD,ORD,BGW,"Baghdad, Iraq",IQ,2027-01-24,3,https://www.aviasales.com/search/ORD2401BGW1?marker=741311
+644,450,USD,AUS,ZCL,"Zacatecas, Mexico",MX,2026-12-16,2,https://www.aviasales.com/search/AUS1612ZCL1?marker=741311
+645,450,USD,ATL,HMO,"Hermosillo, Mexico",MX,2026-12-16,2,https://www.aviasales.com/search/ATL1612HMO1?marker=741311
+646,452,USD,MCO,YYG,"Charlottetown, Canada",CA,2026-12-16,2,https://www.aviasales.com/search/MCO1612YYG1?marker=741311
+647,452,USD,IAD,LIL,"Lille, France",FR,2027-01-28,3,https://www.aviasales.com/search/IAD2801LIL1?marker=741311
+648,453,USD,SEA,YBL,"Campbell River, Canada",CA,2026-12-18,3,https://www.aviasales.com/search/SEA1812YBL1?marker=741311
+649,454,USD,LAX,SHE,"Shenyang, China",CN,2027-03-15,1,https://www.aviasales.com/search/LAX1503SHE1?marker=741311
+650,454,USD,JFK,PEN,"Penang, Malaysia",MY,2027-03-12,2,https://www.aviasales.com/search/JFK1203PEN1?marker=741311
+651,458,USD,JFK,NBO,"Nairobi, Kenya",KE,2027-01-15,1,https://www.aviasales.com/search/JFK1501NBO1?marker=741311
+652,462,USD,IAD,DAD,"Da Nang, Vietnam",VN,2027-02-19,2,https://www.aviasales.com/search/IAD1902DAD1?marker=741311
+653,463,USD,SFO,SZX,"Shenzhen, China",CN,2027-01-05,2,https://www.aviasales.com/search/SFO0501SZX1?marker=741311
+654,464,USD,JFK,EBL,"Erbil, Iraq",IQ,2027-01-09,1,https://www.aviasales.com/search/JFK0901EBL1?marker=741311
+655,464,USD,IAD,MOW,"Moscow, Russia",RU,2027-01-28,3,https://www.aviasales.com/search/IAD2801MOW1?marker=741311
+656,464,USD,MIA,CYA,"Les Cayes, Haiti",HT,2027-02-03,1,https://www.aviasales.com/search/MIA0302CYA1?marker=741311
+657,465,USD,BOS,KKN,"Kirkenes, Norway",NO,2027-02-09,3,https://www.aviasales.com/search/BOS0902KKN1?marker=741311
+658,466,USD,IAH,RTB,"Roatan, Honduras",HN,2026-12-24,2,https://www.aviasales.com/search/IAH2412RTB1?marker=741311
+659,466,USD,SEA,YXY,"Whitehorse, Canada",CA,2026-12-15,1,https://www.aviasales.com/search/SEA1512YXY1?marker=741311
+660,467,USD,SFO,CEC,"Crescent City, United States",US,2026-12-19,3,https://www.aviasales.com/search/SFO1912CEC1?marker=741311
+661,470,USD,IAD,IPT,"Williamsport, United States",US,2026-12-19,3,https://www.aviasales.com/search/IAD1912IPT1?marker=741311
+662,475,USD,JFK,ATQ,"Amritsar, India",IN,2027-02-06,3,https://www.aviasales.com/search/JFK0602ATQ1?marker=741311
+663,475,USD,DEN,SNN,"Shannon, Ireland",IE,2027-05-14,1,https://www.aviasales.com/search/DEN1405SNN1?marker=741311
+664,476,USD,ORD,BHK,"Bukhara, Uzbekistan",UZ,2027-01-18,3,https://www.aviasales.com/search/ORD1801BHK1?marker=741311
+665,478,USD,ATL,GZP,"Alanya, Turkiye",TR,2027-01-17,3,https://www.aviasales.com/search/ATL1701GZP1?marker=741311
+666,480,USD,JFK,PAP,"Port-au-Prince, Haiti",HT,2027-01-08,1,https://www.aviasales.com/search/JFK0801PAP1?marker=741311
+667,482,USD,JFK,LHE,"Lahore, Pakistan",PK,2027-01-31,1,https://www.aviasales.com/search/JFK3101LHE1?marker=741311
+668,483,USD,LAX,MAM,"Matamoros, Mexico",MX,2026-12-18,3,https://www.aviasales.com/search/LAX1812MAM1?marker=741311
+669,484,USD,IAH,MCW,"Mason City, United States",US,2026-12-16,1,https://www.aviasales.com/search/IAH1612MCW1?marker=741311
+670,485,USD,LAX,KBV,"Krabi, Thailand",TH,2027-01-04,2,https://www.aviasales.com/search/LAX0401KBV1?marker=741311
+671,486,USD,LAS,TSN,"Tianjin, China",CN,2027-04-27,2,https://www.aviasales.com/search/LAS2704TSN1?marker=741311
+672,488,USD,MCO,NQZ,"Astana, Kazakhstan",KZ,2027-01-20,3,https://www.aviasales.com/search/MCO2001NQZ1?marker=741311
+673,492,USD,LAX,LGK,"Langkawi, Malaysia",MY,2027-03-22,2,https://www.aviasales.com/search/LAX2203LGK1?marker=741311
+674,494,USD,ATL,BUS,"Batumi, Georgia",GE,2027-02-24,3,https://www.aviasales.com/search/ATL2402BUS1?marker=741311
+675,496,USD,LAS,LMM,"Los Mochis, Mexico",MX,2026-12-18,1,https://www.aviasales.com/search/LAS1812LMM1?marker=741311
+676,496,USD,JFK,AER,"Adler/Sochi, Russia",RU,2027-03-10,2,https://www.aviasales.com/search/JFK1003AER1?marker=741311
+677,497,USD,IAH,COK,"Kochi, India",IN,2027-02-10,3,https://www.aviasales.com/search/IAH1002COK1?marker=741311
+678,498,USD,ATL,BLQ,"Bologna, Italy",IT,2027-05-14,1,https://www.aviasales.com/search/ATL1405BLQ1?marker=741311
+679,502,USD,SEA,PER,"Perth, Australia",AU,2027-02-24,2,https://www.aviasales.com/search/SEA2402PER1?marker=741311
+680,502,USD,TPA,OTH,"North Bend, United States",US,2026-12-16,2,https://www.aviasales.com/search/TPA1612OTH1?marker=741311
+681,502,USD,RDU,ORN,"Oran, Algeria",DZ,2026-12-31,3,https://www.aviasales.com/search/RDU3112ORN1?marker=741311
+682,503,USD,SAN,MMH,"Mammoth Lakes, United States",US,2026-12-21,0,https://www.aviasales.com/search/SAN2112MMH1?marker=741311
+683,506,USD,IAD,JMS,"Jamestown, United States",US,2026-12-17,1,https://www.aviasales.com/search/IAD1712JMS1?marker=741311
+684,506,USD,SEA,YPR,"Prince Rupert, Canada",CA,2026-12-16,1,https://www.aviasales.com/search/SEA1612YPR1?marker=741311
+685,507,USD,MSP,LTO,"Loreto, Mexico",MX,2026-12-17,2,https://www.aviasales.com/search/MSP1712LTO1?marker=741311
+686,512,USD,SEA,LED,"Saint Petersburg, Russia",RU,2027-02-16,3,https://www.aviasales.com/search/SEA1602LED1?marker=741311
+687,513,USD,SAN,ZAG,"Zagreb, Croatia",HR,2027-01-11,2,https://www.aviasales.com/search/SAN1101ZAG1?marker=741311
+688,514,USD,ORD,FAO,"Faro, Portugal",PT,2026-12-25,3,https://www.aviasales.com/search/ORD2512FAO1?marker=741311
+689,517,USD,LAS,SJJ,"Sarajevo, Bosnia and Herzegovina",BA,2027-03-06,3,https://www.aviasales.com/search/LAS0603SJJ1?marker=741311
+690,520,USD,MIA,GVR,"Governador Valadares, Brazil",BR,2027-03-02,2,https://www.aviasales.com/search/MIA0203GVR1?marker=741311
+691,523,USD,JFK,MUX,"Multan, Pakistan",PK,2027-02-14,2,https://www.aviasales.com/search/JFK1402MUX1?marker=741311
+692,523,USD,IAD,KZN,"Kazan, Russia",RU,2027-01-11,4,https://www.aviasales.com/search/IAD1101KZN1?marker=741311
+693,525,USD,JFK,CTA,"Catania, Italy",IT,2026-12-13,1,https://www.aviasales.com/search/JFK1312CTA1?marker=741311
+694,526,USD,IAD,ACC,"Accra, Ghana",GH,2027-03-18,1,https://www.aviasales.com/search/IAD1803ACC1?marker=741311
+695,528,USD,JFK,BNE,"Brisbane, Australia",AU,2027-05-02,1,https://www.aviasales.com/search/JFK0205BNE1?marker=741311
+696,528,USD,JFK,SKD,"Samarkand, Uzbekistan",UZ,2027-02-27,2,https://www.aviasales.com/search/JFK2702SKD1?marker=741311
+697,530,USD,JFK,KWI,"Kuwait City, Kuwait",KW,2027-01-09,1,https://www.aviasales.com/search/JFK0901KWI1?marker=741311
+698,530,USD,LAX,COV,"Mersin, Turkiye",TR,2026-12-31,3,https://www.aviasales.com/search/LAX3112COV1?marker=741311
+699,531,USD,MIA,TGU,"Tegucigalpa, Honduras",HN,2026-12-22,3,https://www.aviasales.com/search/MIA2212TGU1?marker=741311
+700,531,USD,SFO,HEK,"Heihe, China",CN,2027-02-04,1,https://www.aviasales.com/search/SFO0402HEK1?marker=741311
+701,532,USD,JFK,MRV,"Mineralnye Vody, Russia",RU,2027-03-10,2,https://www.aviasales.com/search/JFK1003MRV1?marker=741311
+702,535,USD,IAD,VTE,"Vientiane, Laos",LA,2027-02-15,2,https://www.aviasales.com/search/IAD1502VTE1?marker=741311
+703,539,USD,LAX,NAT,"Natal, Brazil",BR,2027-02-28,2,https://www.aviasales.com/search/LAX2802NAT1?marker=741311
+704,542,USD,SEA,OSS,"Osh, Kyrgyzstan",KG,2027-01-22,3,https://www.aviasales.com/search/SEA2201OSS1?marker=741311
+705,545,USD,BOS,SCO,"Aktau, Kazakhstan",KZ,2027-01-28,3,https://www.aviasales.com/search/BOS2801SCO1?marker=741311
+706,546,USD,DFW,FOC,"Fuzhou, China",CN,2027-02-28,1,https://www.aviasales.com/search/DFW2802FOC1?marker=741311
+707,546,USD,ORD,YZF,"Yellowknife, Canada",CA,2026-12-17,2,https://www.aviasales.com/search/ORD1712YZF1?marker=741311
+708,546,USD,ORD,PMO,"Palermo, Italy",IT,2027-03-19,3,https://www.aviasales.com/search/ORD1903PMO1?marker=741311
+709,548,USD,DFW,FIH,"Kinshasa, Democratic Republic of the Congo",CD,2027-03-15,2,https://www.aviasales.com/search/DFW1503FIH1?marker=741311
+710,548,USD,JFK,VRA,"Varadero, Cuba",CU,2027-01-25,1,https://www.aviasales.com/search/JFK2501VRA1?marker=741311
+711,550,USD,JFK,KRR,"Krasnodar, Russia",RU,2027-01-29,3,https://www.aviasales.com/search/JFK2901KRR1?marker=741311
+712,550,USD,MIA,DVL,"Devils Lake, United States",US,2026-12-20,1,https://www.aviasales.com/search/MIA2012DVL1?marker=741311
+713,552,USD,ORD,OGZ,"Vladikavkaz, Russia",RU,2027-05-10,2,https://www.aviasales.com/search/ORD1005OGZ1?marker=741311
+714,552,USD,MIA,SKB,"Basseterre, Saint Kitts and Nevis",KN,2026-12-23,1,https://www.aviasales.com/search/MIA2312SKB1?marker=741311
+715,554,USD,MIA,URA,"Oral, Kazakhstan",KZ,2027-03-29,2,https://www.aviasales.com/search/MIA2903URA1?marker=741311
+716,554,USD,PDX,HOG,"Holguin, Cuba",CU,2027-02-22,2,https://www.aviasales.com/search/PDX2202HOG1?marker=741311
+717,555,USD,ORD,SFG,"Saint Martin, Saint Martin",MF,2027-01-21,3,https://www.aviasales.com/search/ORD2101SFG1?marker=741311
+718,555,USD,LAX,AXP,"Spring Point, Bahamas",BS,2027-03-15,3,https://www.aviasales.com/search/LAX1503AXP1?marker=741311
+719,556,USD,JFK,KLU,"Klagenfurt, Austria",AT,2027-01-06,5,https://www.aviasales.com/search/JFK0601KLU1?marker=741311
+720,557,USD,JFK,CPT,"Cape Town, South Africa",ZA,2027-02-21,2,https://www.aviasales.com/search/JFK2102CPT1?marker=741311
+721,557,USD,LAX,STR,"Stuttgart, Germany",DE,2026-12-12,1,https://www.aviasales.com/search/LAX1212STR1?marker=741311
+722,560,USD,BOS,MSQ,"Minsk, Belarus",BY,2027-01-17,4,https://www.aviasales.com/search/BOS1701MSQ1?marker=741311
+723,562,USD,JFK,PEI,"Pereira, Colombia",CO,2026-12-24,2,https://www.aviasales.com/search/JFK2412PEI1?marker=741311
+724,562,USD,LAX,CIT,"Shymkent, Kazakhstan",KZ,2027-02-28,4,https://www.aviasales.com/search/LAX2802CIT1?marker=741311
+725,562,USD,LAX,IXC,"Chandigarh, India",IN,2027-03-01,2,https://www.aviasales.com/search/LAX0103IXC1?marker=741311
+726,563,USD,PHX,USU,"Busuanga, Philippines",PH,2027-05-13,3,https://www.aviasales.com/search/PHX1305USU1?marker=741311
+727,567,USD,LAX,SFN,"Santa Fe, Argentina",AR,2027-04-12,2,https://www.aviasales.com/search/LAX1204SFN1?marker=741311
+728,567,USD,IAH,OLB,"Olbia, Italy",IT,2027-05-25,2,https://www.aviasales.com/search/IAH2505OLB1?marker=741311
+729,567,USD,SLC,URC,"Urumqi, China",CN,2027-01-13,2,https://www.aviasales.com/search/SLC1301URC1?marker=741311
+730,571,USD,LAX,GOT,"Gothenburg, Sweden",SE,2026-12-23,1,https://www.aviasales.com/search/LAX2312GOT1?marker=741311
+731,574,USD,JFK,DYU,"Dushanbe, Tajikistan",TJ,2027-01-31,2,https://www.aviasales.com/search/JFK3101DYU1?marker=741311
+732,574,USD,JFK,UTP,"Pattaya, Thailand",TH,2027-01-05,2,https://www.aviasales.com/search/JFK0501UTP1?marker=741311
+733,575,USD,SEA,OKA,"Okinawa, Japan",JP,2027-03-20,1,https://www.aviasales.com/search/SEA2003OKA1?marker=741311
+734,576,USD,ORD,GUW,"Atyrau, Kazakhstan",KZ,2026-12-31,3,https://www.aviasales.com/search/ORD3112GUW1?marker=741311
+735,577,USD,LAX,UBN,"Ulaanbaatar, Mongolia",MN,2027-01-04,2,https://www.aviasales.com/search/LAX0401UBN1?marker=741311
+736,579,USD,LAX,BLR,"Bengaluru, India",IN,2027-01-14,2,https://www.aviasales.com/search/LAX1401BLR1?marker=741311
+737,581,USD,JFK,CWB,"Curitiba, Brazil",BR,2027-02-08,3,https://www.aviasales.com/search/JFK0802CWB1?marker=741311
+738,582,USD,DFW,RHO,"Rhodes, Greece",GR,2027-05-07,1,https://www.aviasales.com/search/DFW0705RHO1?marker=741311
+739,584,USD,IAD,UFA,"Ufa, Russia",RU,2027-01-28,4,https://www.aviasales.com/search/IAD2801UFA1?marker=741311
+740,584,USD,JFK,BAH,"Manama, Bahrain",BH,2027-01-09,1,https://www.aviasales.com/search/JFK0901BAH1?marker=741311
+741,584,USD,JFK,VQS,"Vieques, Puerto Rico",PR,2026-12-26,2,https://www.aviasales.com/search/JFK2612VQS1?marker=741311
+742,584,USD,LAX,TAG,"Tagbilaran, Philippines",PH,2027-01-06,2,https://www.aviasales.com/search/LAX0601TAG1?marker=741311
+743,585,USD,MIA,BRA,"Barreiras, Brazil",BR,2027-06-01,3,https://www.aviasales.com/search/MIA0106BRA1?marker=741311
+744,586,USD,LAX,CLQ,"Colima, Mexico",MX,2026-12-18,2,https://www.aviasales.com/search/LAX1812CLQ1?marker=741311
+745,588,USD,SFO,TUN,"Tunis, Tunisia",TN,2027-02-21,2,https://www.aviasales.com/search/SFO2102TUN1?marker=741311
+746,588,USD,IAH,MTT,"Minatitlan, Mexico",MX,2026-12-22,3,https://www.aviasales.com/search/IAH2212MTT1?marker=741311
+747,589,USD,JFK,HGO,"Korhogo, Ivory Coast",CI,2027-01-07,2,https://www.aviasales.com/search/JFK0701HGO1?marker=741311
+748,590,USD,SEA,KUF,"Samara, Russia",RU,2027-02-24,4,https://www.aviasales.com/search/SEA2402KUF1?marker=741311
+749,591,USD,JFK,ZNZ,"Zanzibar, Tanzania",TZ,2027-01-27,1,https://www.aviasales.com/search/JFK2701ZNZ1?marker=741311
+750,593,USD,JFK,IAS,"Iasi, Romania",RO,2027-01-02,1,https://www.aviasales.com/search/JFK0201IAS1?marker=741311
+751,593,USD,LAX,VVO,"Vladivostok, Russia",RU,2027-01-21,2,https://www.aviasales.com/search/LAX2101VVO1?marker=741311
+752,596,USD,JFK,MCX,"Makhachkala, Russia",RU,2027-01-19,2,https://www.aviasales.com/search/JFK1901MCX1?marker=741311
+753,598,USD,JFK,LPA,"Las Palmas, Spain",ES,2026-12-14,1,https://www.aviasales.com/search/JFK1412LPA1?marker=741311
+754,598,USD,MIA,XMN,"Xiamen, China",CN,2027-01-12,2,https://www.aviasales.com/search/MIA1201XMN1?marker=741311
+755,598,USD,LAX,AGB,"Augsburg, Germany",DE,2026-12-31,1,https://www.aviasales.com/search/LAX3112AGB1?marker=741311
+756,598,USD,LAX,SSA,"Salvador, Brazil",BR,2027-02-28,3,https://www.aviasales.com/search/LAX2802SSA1?marker=741311
+757,600,USD,JFK,DLA,"Douala, Cameroon",CM,2027-01-08,1,https://www.aviasales.com/search/JFK0801DLA1?marker=741311
+758,602,USD,ORD,MAO,"Manaus, Brazil",BR,2026-12-25,2,https://www.aviasales.com/search/ORD2512MAO1?marker=741311
+759,603,USD,JFK,KGL,"Kigali, Rwanda",RW,2027-01-03,1,https://www.aviasales.com/search/JFK0301KGL1?marker=741311
+760,612,USD,LAX,BJL,"Banjul, Gambia",GM,2027-03-10,2,https://www.aviasales.com/search/LAX1003BJL1?marker=741311
+761,615,USD,BOS,YVB,"Bonaventure, Canada",CA,2027-01-28,1,https://www.aviasales.com/search/BOS2801YVB1?marker=741311
+762,615,USD,SFO,BPN,"Balikpapan, Indonesia",ID,2027-02-11,2,https://www.aviasales.com/search/SFO1102BPN1?marker=741311
+763,615,USD,DEN,HER,"Heraklion, Greece",GR,2026-12-24,1,https://www.aviasales.com/search/DEN2412HER1?marker=741311
+764,618,USD,JFK,SVX,"Yekaterinburg, Russia",RU,2027-01-27,2,https://www.aviasales.com/search/JFK2701SVX1?marker=741311
+765,624,USD,JFK,FNA,"Freetown, Sierra Leone",SL,2027-01-02,1,https://www.aviasales.com/search/JFK0201FNA1?marker=741311
+766,625,USD,LAX,OVB,"Novosibirsk, Russia",RU,2027-03-30,4,https://www.aviasales.com/search/LAX3003OVB1?marker=741311
+767,627,USD,IAD,KBL,"Kabul, Afghanistan",AF,2027-01-02,2,https://www.aviasales.com/search/IAD0201KBL1?marker=741311
+768,628,USD,ORD,PEE,"Perm, Russia",RU,2027-01-14,3,https://www.aviasales.com/search/ORD1401PEE1?marker=741311
+769,631,USD,MIA,ETZ,"Metz/Nancy, France",FR,2027-05-13,1,https://www.aviasales.com/search/MIA1305ETZ1?marker=741311
+770,632,USD,JFK,PUQ,"Punta Arenas, Chile",CL,2027-01-13,3,https://www.aviasales.com/search/JFK1301PUQ1?marker=741311
+771,633,USD,SFO,BOB,"Bora Bora, French Polynesia",PF,2026-12-27,1,https://www.aviasales.com/search/SFO2712BOB1?marker=741311
+772,633,USD,PDX,KTN,"Ketchikan, United States",US,2026-12-16,1,https://www.aviasales.com/search/PDX1612KTN1?marker=741311
+773,635,USD,JFK,NCU,"Nukus, Uzbekistan",UZ,2027-05-10,2,https://www.aviasales.com/search/JFK1005NCU1?marker=741311
+774,636,USD,JFK,TJM,"Tyumen, Russia",RU,2027-04-11,3,https://www.aviasales.com/search/JFK1104TJM1?marker=741311
+775,637,USD,MCO,REC,"Recife, Brazil",BR,2027-02-14,3,https://www.aviasales.com/search/MCO1402REC1?marker=741311
+776,638,USD,MCO,TAO,"Qingdao, China",CN,2027-01-22,3,https://www.aviasales.com/search/MCO2201TAO1?marker=741311
+777,638,USD,SLC,YQG,"Windsor, Canada",CA,2026-12-15,3,https://www.aviasales.com/search/SLC1512YQG1?marker=741311
+778,639,USD,LAX,ALY,"Alexandria, Egypt",EG,2026-12-29,1,https://www.aviasales.com/search/LAX2912ALY1?marker=741311
+779,640,USD,JFK,CEK,"Chelyabinsk, Russia",RU,2027-02-06,3,https://www.aviasales.com/search/JFK0602CEK1?marker=741311
+780,641,USD,JFK,VOG,"Volgograd, Russia",RU,2027-04-07,4,https://www.aviasales.com/search/JFK0704VOG1?marker=741311
+781,643,USD,JFK,KRN,"Kiruna, Sweden",SE,2026-12-28,3,https://www.aviasales.com/search/JFK2812KRN1?marker=741311
+782,645,USD,CLT,VTZ,"Visakhapatnam, India",IN,2027-01-08,2,https://www.aviasales.com/search/CLT0801VTZ1?marker=741311
+783,646,USD,LAX,UGC,"Urgench, Uzbekistan",UZ,2027-03-03,2,https://www.aviasales.com/search/LAX0303UGC1?marker=741311
+784,650,USD,BOS,CGQ,"Changchun, China",CN,2027-01-18,2,https://www.aviasales.com/search/BOS1801CGQ1?marker=741311
+785,652,USD,MIA,ODB,"Cordoba, Spain",ES,2026-12-20,3,https://www.aviasales.com/search/MIA2012ODB1?marker=741311
+786,653,USD,LAX,AQG,"Anqing, China",CN,2027-03-07,2,https://www.aviasales.com/search/LAX0703AQG1?marker=741311
+787,655,USD,JFK,MRU,"Mauritius, Mauritius",MU,2027-02-02,3,https://www.aviasales.com/search/JFK0202MRU1?marker=741311
+788,657,USD,ORD,FRS,"Flores, Guatemala",GT,2026-12-20,3,https://www.aviasales.com/search/ORD2012FRS1?marker=741311
+789,661,USD,JFK,ASU,"Asuncion, Paraguay",PY,2027-04-23,3,https://www.aviasales.com/search/JFK2304ASU1?marker=741311
+790,664,USD,ORD,FEG,"Fergana, Uzbekistan",UZ,2027-01-26,2,https://www.aviasales.com/search/ORD2601FEG1?marker=741311
+791,664,USD,LAX,MCT,"Muscat, Oman",OM,2027-03-13,4,https://www.aviasales.com/search/LAX1303MCT1?marker=741311
+792,664,USD,SEA,YCG,"Castlegar, Canada",CA,2026-12-19,1,https://www.aviasales.com/search/SEA1912YCG1?marker=741311
+793,670,USD,JFK,HGH,"Hangzhou, China",CN,2027-01-09,1,https://www.aviasales.com/search/JFK0901HGH1?marker=741311
+794,673,USD,LAX,IKT,"Irkutsk, Russia",RU,2027-02-22,2,https://www.aviasales.com/search/LAX2202IKT1?marker=741311
+795,675,USD,PDX,YYF,"Penticton, Canada",CA,2026-12-18,2,https://www.aviasales.com/search/PDX1812YYF1?marker=741311
+796,676,USD,MSP,SIT,"Sitka, United States",US,2026-12-18,1,https://www.aviasales.com/search/MSP1812SIT1?marker=741311
+797,677,USD,ORD,EBB,"Entebbe, Uganda",UG,2026-12-30,1,https://www.aviasales.com/search/ORD3012EBB1?marker=741311
+798,678,USD,JFK,ULH,"Al Ula, Saudi Arabia",SA,2027-01-04,1,https://www.aviasales.com/search/JFK0401ULH1?marker=741311
+799,680,USD,SFO,KJA,"Krasnoyarsk, Russia",RU,2027-01-28,4,https://www.aviasales.com/search/SFO2801KJA1?marker=741311
+800,681,USD,JFK,HUY,"Humberside, United Kingdom",GB,2027-01-05,1,https://www.aviasales.com/search/JFK0501HUY1?marker=741311
+801,681,USD,MSP,LCE,"La Ceiba, Honduras",HN,2026-12-22,4,https://www.aviasales.com/search/MSP2212LCE1?marker=741311
+802,683,USD,LAX,MAB,"Maraba, Brazil",BR,2026-12-24,2,https://www.aviasales.com/search/LAX2412MAB1?marker=741311
+803,683,USD,SFO,AZN,"Andijan, Uzbekistan",UZ,2026-12-30,4,https://www.aviasales.com/search/SFO3012AZN1?marker=741311
+804,691,USD,JFK,NMA,"Namangan, Uzbekistan",UZ,2027-01-21,2,https://www.aviasales.com/search/JFK2101NMA1?marker=741311
+805,694,USD,SFO,KNU,"Kanpur, India",IN,2027-01-10,4,https://www.aviasales.com/search/SFO1001KNU1?marker=741311
+806,702,USD,JFK,JNB,"Johannesburg, South Africa",ZA,2027-02-21,2,https://www.aviasales.com/search/JFK2102JNB1?marker=741311
+807,703,USD,IAD,OUA,"Ouagadougou, Burkina Faso",BF,2027-01-14,1,https://www.aviasales.com/search/IAD1401OUA1?marker=741311
+808,707,USD,JFK,GOJ,"Nizhniy Novgorod, Russia",RU,2027-05-01,3,https://www.aviasales.com/search/JFK0105GOJ1?marker=741311
+809,710,USD,JFK,LNZ,"Linz, Austria",AT,2027-05-24,3,https://www.aviasales.com/search/JFK2405LNZ1?marker=741311
+810,716,USD,BOS,PDL,"Ponta Delgada, Portugal",PT,2026-12-25,2,https://www.aviasales.com/search/BOS2512PDL1?marker=741311
+811,718,USD,IAD,DUR,"Durban, South Africa",ZA,2027-02-18,2,https://www.aviasales.com/search/IAD1802DUR1?marker=741311
+812,720,USD,BOS,NOZ,"Novokuznetsk, Russia",RU,2027-02-27,4,https://www.aviasales.com/search/BOS2702NOZ1?marker=741311
+813,720,USD,RDU,FON,"Fortuna, Costa Rica",CR,2026-12-22,3,https://www.aviasales.com/search/RDU2212FON1?marker=741311
+814,724,USD,LAX,IDR,"Indore, India",IN,2027-01-10,2,https://www.aviasales.com/search/LAX1001IDR1?marker=741311
+815,727,USD,SEA,LAD,"Luanda, Angola",AO,2027-01-11,3,https://www.aviasales.com/search/SEA1101LAD1?marker=741311
+816,730,USD,ORD,KSN,"Kostanay, Kazakhstan",KZ,2027-02-19,3,https://www.aviasales.com/search/ORD1902KSN1?marker=741311
+817,731,USD,JFK,BKO,"Bamako, Mali",ML,2027-01-23,1,https://www.aviasales.com/search/JFK2301BKO1?marker=741311
+818,738,USD,LAX,OMS,"Omsk, Russia",RU,2027-01-16,4,https://www.aviasales.com/search/LAX1601OMS1?marker=741311
+819,739,USD,JFK,ADD,"Addis Ababa, Ethiopia",ET,2026-12-28,1,https://www.aviasales.com/search/JFK2812ADD1?marker=741311
+820,743,USD,DCA,DLI,"Dalat, Vietnam",VN,2027-01-03,3,https://www.aviasales.com/search/DCA0301DLI1?marker=741311
+821,743,USD,SAN,CVM,"Ciudad Victoria, Mexico",MX,2026-12-21,2,https://www.aviasales.com/search/SAN2112CVM1?marker=741311
+822,744,USD,JFK,LFW,"Lome, Togo",TG,2026-12-31,2,https://www.aviasales.com/search/JFK3112LFW1?marker=741311
+823,745,USD,MIA,LYR,"Longyearbyen, Svalbard and Jan Mayen",SJ,2026-12-12,2,https://www.aviasales.com/search/MIA1212LYR1?marker=741311
+824,747,USD,JFK,BSR,"Basra, Iraq",IQ,2027-01-09,2,https://www.aviasales.com/search/JFK0901BSR1?marker=741311
+825,748,USD,SFO,REN,"Orenburg, Russia",RU,2027-02-01,3,https://www.aviasales.com/search/SFO0102REN1?marker=741311
+826,754,USD,JFK,TMJ,"Termez, Uzbekistan",UZ,2027-01-08,3,https://www.aviasales.com/search/JFK0801TMJ1?marker=741311
+827,754,USD,JFK,SGC,"Surgut, Russia",RU,2026-12-30,3,https://www.aviasales.com/search/JFK3012SGC1?marker=741311
+828,754,USD,SEA,UUS,"Yuzhno-Sakhalinsk, Russia",RU,2027-01-20,3,https://www.aviasales.com/search/SEA2001UUS1?marker=741311
+829,755,USD,LAX,CNX,"Chiang Mai, Thailand",TH,2026-12-23,2,https://www.aviasales.com/search/LAX2312CNX1?marker=741311
+830,755,USD,TPA,PPS,"Puerto Princesa, Philippines",PH,2027-01-13,3,https://www.aviasales.com/search/TPA1301PPS1?marker=741311
+831,761,USD,MIA,KGD,"Kaliningrad, Russia",RU,2027-02-14,4,https://www.aviasales.com/search/MIA1402KGD1?marker=741311
+832,763,USD,TPA,FLW,"Flores Island (Azores), Portugal",PT,2026-12-17,2,https://www.aviasales.com/search/TPA1712FLW1?marker=741311
+833,765,USD,JFK,CCU,"Kolkata, India",IN,2026-12-30,1,https://www.aviasales.com/search/JFK3012CCU1?marker=741311
+834,766,USD,JFK,SEZ,"Mahe, Seychelles",SC,2027-02-01,2,https://www.aviasales.com/search/JFK0102SEZ1?marker=741311
+835,769,USD,ORD,KHV,"Khabarovsk, Russia",RU,2026-12-29,3,https://www.aviasales.com/search/ORD2912KHV1?marker=741311
+836,778,USD,JFK,ASF,"Astrakhan, Russia",RU,2027-02-16,3,https://www.aviasales.com/search/JFK1602ASF1?marker=741311
+837,779,USD,SFO,ASB,"Ashgabat, Turkmenistan",TM,2027-02-21,2,https://www.aviasales.com/search/SFO2102ASB1?marker=741311
+838,780,USD,JFK,MLW,"Monrovia, Liberia",LR,2027-03-19,2,https://www.aviasales.com/search/JFK1903MLW1?marker=741311
+839,786,USD,JFK,PHC,"Port Harcourt, Nigeria",NG,2027-01-08,2,https://www.aviasales.com/search/JFK0801PHC1?marker=741311
+840,787,USD,LAX,DRW,"Darwin, Australia",AU,2026-12-27,2,https://www.aviasales.com/search/LAX2712DRW1?marker=741311
+841,789,USD,JFK,UUD,"Ulan-Ude, Russia",RU,2027-02-21,4,https://www.aviasales.com/search/JFK2102UUD1?marker=741311
+842,790,USD,ATL,BAX,"Barnaul, Russia",RU,2027-01-13,4,https://www.aviasales.com/search/ATL1301BAX1?marker=741311
+843,791,USD,BNA,DAR,"Dar Es Salaam, Tanzania",TZ,2027-04-03,2,https://www.aviasales.com/search/BNA0304DAR1?marker=741311
+844,795,USD,JFK,SNU,"Santa Clara, Cuba",CU,2027-01-07,2,https://www.aviasales.com/search/JFK0701SNU1?marker=741311
+845,795,USD,IAD,BQS,"Blagoveschensk, Russia",RU,2027-02-01,4,https://www.aviasales.com/search/IAD0102BQS1?marker=741311
+846,802,USD,JFK,TZX,"Trabzon, Turkiye",TR,2026-12-24,3,https://www.aviasales.com/search/JFK2412TZX1?marker=741311
+847,802,USD,IAD,ABV,"Abuja, Nigeria",NG,2026-12-29,2,https://www.aviasales.com/search/IAD2912ABV1?marker=741311
+848,807,USD,LAX,KSM,"Saint Mary's, United States",US,2027-01-28,3,https://www.aviasales.com/search/LAX2801KSM1?marker=741311
+849,807,USD,SEA,PKC,"Petropavlovsk-Kamchatsky, Russia",RU,2027-01-27,4,https://www.aviasales.com/search/SEA2701PKC1?marker=741311
+850,814,USD,LAX,OME,"Nome, United States",US,2026-12-12,1,https://www.aviasales.com/search/LAX1212OME1?marker=741311
+851,815,USD,JFK,YZZ,"Trail, Canada",CA,2026-12-17,2,https://www.aviasales.com/search/JFK1712YZZ1?marker=741311
+852,822,USD,FLL,MAR,"Maracaibo, Venezuela",VE,2026-12-12,2,https://www.aviasales.com/search/FLL1212MAR1?marker=741311
+853,830,USD,SFO,WLG,"Wellington, New Zealand",NZ,2026-12-27,2,https://www.aviasales.com/search/SFO2712WLG1?marker=741311
+854,836,USD,JFK,ZYL,"Sylhet, Bangladesh",BD,2026-12-30,3,https://www.aviasales.com/search/JFK3012ZYL1?marker=741311
+855,837,USD,ORD,FOR,"Fortaleza, Brazil",BR,2026-12-25,1,https://www.aviasales.com/search/ORD2512FOR1?marker=741311
+856,840,USD,JFK,UKK,"Oskemen, Kazakhstan",KZ,2026-12-27,3,https://www.aviasales.com/search/JFK2712UKK1?marker=741311
+857,850,USD,LAX,MDQ,"Mar Del Plata, Argentina",AR,2026-12-21,2,https://www.aviasales.com/search/LAX2112MDQ1?marker=741311
+858,857,USD,MIA,KUN,"Kaunas, Lithuania",LT,2026-12-18,2,https://www.aviasales.com/search/MIA1812KUN1?marker=741311
+859,858,USD,JFK,ULY,"Ulyanovsk, Russia",RU,2026-12-30,4,https://www.aviasales.com/search/JFK3012ULY1?marker=741311
+860,863,USD,SFO,ROR,"Koror, Palau",PW,2027-01-21,2,https://www.aviasales.com/search/SFO2101ROR1?marker=741311
+861,874,USD,LAX,VGD,"Vologda, Russia",RU,2026-12-31,3,https://www.aviasales.com/search/LAX3112VGD1?marker=741311
+862,880,USD,PHX,BLB,"Balboa, Panama",PA,2026-12-18,2,https://www.aviasales.com/search/PHX1812BLB1?marker=741311
+863,882,USD,JFK,JPA,"Joao Pessoa, Brazil",BR,2026-12-24,2,https://www.aviasales.com/search/JFK2412JPA1?marker=741311
+864,882,USD,JFK,PFO,"Paphos, Cyprus",CY,2026-12-26,2,https://www.aviasales.com/search/JFK2612PFO1?marker=741311
+865,882,USD,PHX,LBJ,"Labuan Bajo, Indonesia",ID,2026-12-26,3,https://www.aviasales.com/search/PHX2612LBJ1?marker=741311
+866,884,USD,IAD,ABA,"Abakan, Russia",RU,2026-12-12,3,https://www.aviasales.com/search/IAD1212ABA1?marker=741311
+867,885,USD,SFO,CHC,"Christchurch, New Zealand",NZ,2026-12-25,2,https://www.aviasales.com/search/SFO2512CHC1?marker=741311
+868,888,USD,ATL,GBE,"Gaborone, Botswana",BW,2027-01-06,1,https://www.aviasales.com/search/ATL0601GBE1?marker=741311
+869,890,USD,JFK,NAG,"Nagpur, India",IN,2026-12-25,3,https://www.aviasales.com/search/JFK2512NAG1?marker=741311
+870,905,USD,JFK,CAY,"Cayenne, French Guiana",GF,2027-02-03,4,https://www.aviasales.com/search/JFK0302CAY1?marker=741311
+871,905,USD,BOS,MQF,"Magnitogorsk, Russia",RU,2026-12-12,4,https://www.aviasales.com/search/BOS1212MQF1?marker=741311
+872,905,USD,IAD,MPL,"Montpellier, France",FR,2026-12-22,3,https://www.aviasales.com/search/IAD2212MPL1?marker=741311
+873,913,USD,JFK,MYD,"Malindi, Kenya",KE,2026-12-27,1,https://www.aviasales.com/search/JFK2712MYD1?marker=741311
+874,920,USD,MIA,NJC,"Nizhnevartovsk, Russia",RU,2026-12-28,4,https://www.aviasales.com/search/MIA2812NJC1?marker=741311
+875,920,USD,AUS,PDS,"Piedras Negras, Mexico",MX,2026-12-18,3,https://www.aviasales.com/search/AUS1812PDS1?marker=741311
+876,922,USD,LAX,TDX,"Trat, Thailand",TH,2027-01-04,3,https://www.aviasales.com/search/LAX0401TDX1?marker=741311
+877,924,USD,IAD,SOU,"Southampton, United Kingdom",GB,2026-12-19,2,https://www.aviasales.com/search/IAD1912SOU1?marker=741311
+878,925,USD,MIA,BJM,"Bujumbura, Burundi",BI,2026-12-19,3,https://www.aviasales.com/search/MIA1912BJM1?marker=741311
+879,934,USD,LAX,CSY,"Cheboksary, Russia",RU,2026-12-14,4,https://www.aviasales.com/search/LAX1412CSY1?marker=741311
+880,941,USD,MCO,GRV,"Groznyy, Russia",RU,2027-02-21,4,https://www.aviasales.com/search/MCO2102GRV1?marker=741311
+881,944,USD,JFK,HRI,"Hambantota, Sri Lanka",LK,2027-02-01,2,https://www.aviasales.com/search/JFK0102HRI1?marker=741311
+882,947,USD,BOS,TER,"Terceira, Portugal",PT,2026-12-21,0,https://www.aviasales.com/search/BOS2112TER1?marker=741311
+883,964,USD,DCA,KOS,"Sihanoukville, Cambodia",KH,2027-01-03,3,https://www.aviasales.com/search/DCA0301KOS1?marker=741311
+884,968,USD,LAX,PPK,"Petropavl, Kazakhstan",KZ,2027-01-20,3,https://www.aviasales.com/search/LAX2001PPK1?marker=741311
+885,969,USD,MIA,NBC,"Naberezhnye Chelny, Russia",RU,2026-12-31,4,https://www.aviasales.com/search/MIA3112NBC1?marker=741311
+886,973,USD,JFK,YYB,"North Bay, Canada",CA,2026-12-16,4,https://www.aviasales.com/search/JFK1612YYB1?marker=741311
+887,979,USD,SFO,ZQN,"Queenstown, New Zealand",NZ,2027-01-01,3,https://www.aviasales.com/search/SFO0101ZQN1?marker=741311
+888,983,USD,LAX,ADL,"Adelaide, Australia",AU,2027-01-06,3,https://www.aviasales.com/search/LAX0601ADL1?marker=741311
+889,985,USD,ORD,AKX,"Aktobe, Kazakhstan",KZ,2026-12-15,3,https://www.aviasales.com/search/ORD1512AKX1?marker=741311
+890,987,USD,LAX,HTA,"Chita, Russia",RU,2027-01-04,4,https://www.aviasales.com/search/LAX0401HTA1?marker=741311
+891,995,USD,DEN,MGQ,"Mogadishu, Somalia",SO,2027-01-06,1,https://www.aviasales.com/search/DEN0601MGQ1?marker=741311
+892,997,USD,SLC,YXC,"Cranbrook, Canada",CA,2026-12-18,2,https://www.aviasales.com/search/SLC1812YXC1?marker=741311
+893,1000,USD,JFK,TOF,"Tomsk, Russia",RU,2027-01-01,3,https://www.aviasales.com/search/JFK0101TOF1?marker=741311
+894,1000,USD,JFK,STW,"Stavropol, Russia",RU,2026-12-14,3,https://www.aviasales.com/search/JFK1412STW1?marker=741311
+895,1002,USD,PHX,PPG,"Pago Pago, American Samoa",AS,2027-05-15,2,https://www.aviasales.com/search/PHX1505PPG1?marker=741311
+896,1004,USD,JFK,YQY,"Sydney, Canada",CA,2026-12-18,3,https://www.aviasales.com/search/JFK1812YQY1?marker=741311
+897,1004,USD,JFK,BRQ,"Brno, Czech Republic",CZ,2026-12-20,3,https://www.aviasales.com/search/JFK2012BRQ1?marker=741311
+898,1010,USD,SFO,PRI,"Praslin Island, Seychelles",SC,2027-01-21,2,https://www.aviasales.com/search/SFO2101PRI1?marker=741311
+899,1017,USD,FLL,JHB,"Johor Bahru, Malaysia",MY,2026-12-27,4,https://www.aviasales.com/search/FLL2712JHB1?marker=741311
+900,1023,USD,PHX,KOE,"Kupang, Indonesia",ID,2026-12-25,4,https://www.aviasales.com/search/PHX2512KOE1?marker=741311
+901,1031,USD,BOS,LJU,"Ljubljana, Slovenia",SI,2026-12-19,2,https://www.aviasales.com/search/BOS1912LJU1?marker=741311
+902,1046,USD,BOS,FOG,"Foggia, Italy",IT,2026-12-17,3,https://www.aviasales.com/search/BOS1712FOG1?marker=741311
+903,1050,USD,FLL,BLA,"Barcelona, Venezuela",VE,2026-12-22,1,https://www.aviasales.com/search/FLL2212BLA1?marker=741311
+904,1052,USD,JFK,PKV,"Pskov, Russia",RU,2026-12-26,3,https://www.aviasales.com/search/JFK2612PKV1?marker=741311
+905,1058,USD,LAS,CSG,"Columbus, United States",US,2026-12-17,2,https://www.aviasales.com/search/LAS1712CSG1?marker=741311
+906,1061,USD,SAN,HAJ,"Hannover, Germany",DE,2026-12-19,2,https://www.aviasales.com/search/SAN1912HAJ1?marker=741311
+907,1065,USD,DFW,YKS,"Yakutsk, Russia",RU,2027-01-11,4,https://www.aviasales.com/search/DFW1101YKS1?marker=741311
+908,1085,USD,LAX,IPC,"Easter Island, Chile",CL,2026-12-16,3,https://www.aviasales.com/search/LAX1612IPC1?marker=741311
+909,1089,USD,JFK,BDQ,"Vadodara, India",IN,2026-12-15,4,https://www.aviasales.com/search/JFK1512BDQ1?marker=741311
+910,1100,USD,MIA,NUX,"Novy Urengoy, Russia",RU,2026-12-14,4,https://www.aviasales.com/search/MIA1412NUX1?marker=741311
+911,1126,USD,IAH,YIW,"Yiwu, China",CN,2026-12-22,3,https://www.aviasales.com/search/IAH2212YIW1?marker=741311
+912,1135,USD,JFK,CBR,"Canberra, Australia",AU,2026-12-30,3,https://www.aviasales.com/search/JFK3012CBR1?marker=741311
+913,1138,USD,ORD,DMM,"Dammam, Saudi Arabia",SA,2026-12-16,4,https://www.aviasales.com/search/ORD1612DMM1?marker=741311
+914,1172,USD,JFK,HBA,"Hobart, Australia",AU,2027-01-05,2,https://www.aviasales.com/search/JFK0501HBA1?marker=741311
+915,1206,USD,ORD,FNJ,"Pyongyang, North Korea",KP,2027-02-12,2,https://www.aviasales.com/search/ORD1202FNJ1?marker=741311
+916,1212,USD,JFK,ABY,"Albany, United States",US,2026-12-17,3,https://www.aviasales.com/search/JFK1712ABY1?marker=741311
+917,1225,USD,LAX,GUM,"Hagatna, Guam",GU,2026-12-16,3,https://www.aviasales.com/search/LAX1612GUM1?marker=741311
+918,1236,USD,IAH,TJU,"Kulyab, Tajikistan",TJ,2027-01-02,4,https://www.aviasales.com/search/IAH0201TJU1?marker=741311
+919,1237,USD,DTW,WDH,"Windhoek, Namibia",NA,2027-04-01,3,https://www.aviasales.com/search/DTW0104WDH1?marker=741311
+920,1241,USD,LAX,RTW,"Saratov, Russia",RU,2027-03-12,2,https://www.aviasales.com/search/LAX1203RTW1?marker=741311
+921,1270,USD,JFK,VFA,"Victoria Falls, Zimbabwe",ZW,2026-12-26,1,https://www.aviasales.com/search/JFK2612VFA1?marker=741311
+922,1273,USD,JFK,LBD,"Khujand, Tajikistan",TJ,2026-12-26,3,https://www.aviasales.com/search/JFK2612LBD1?marker=741311
+923,1285,USD,LAX,MAJ,"Majuro, Marshall Islands",MH,2027-01-22,1,https://www.aviasales.com/search/LAX2201MAJ1?marker=741311
+924,1293,USD,SFO,ROT,"Rotorua, New Zealand",NZ,2026-12-22,2,https://www.aviasales.com/search/SFO2212ROT1?marker=741311
+925,1306,USD,JFK,OOL,"Gold Coast, Australia",AU,2026-12-24,3,https://www.aviasales.com/search/JFK2412OOL1?marker=741311
+926,1315,USD,JFK,LLI,"Lalibela, Ethiopia",ET,2026-12-20,2,https://www.aviasales.com/search/JFK2012LLI1?marker=741311
+927,1353,USD,SFO,IJK,"Izhevsk, Russia",RU,2026-12-23,4,https://www.aviasales.com/search/SFO2312IJK1?marker=741311
+928,1357,USD,JFK,BTK,"Bratsk, Russia",RU,2026-12-25,3,https://www.aviasales.com/search/JFK2512BTK1?marker=741311
+929,1419,USD,LAX,NOS,"Nossi-Be, Madagascar",MG,2027-03-17,3,https://www.aviasales.com/search/LAX1703NOS1?marker=741311
+930,1427,USD,TPA,TRV,"Thiruvananthapuram, India",IN,2026-12-14,3,https://www.aviasales.com/search/TPA1412TRV1?marker=741311
+931,1434,USD,IAH,IGT,"Magas, Russia",RU,2026-12-17,4,https://www.aviasales.com/search/IAH1712IGT1?marker=741311
+932,1448,USD,IAD,DGT,"Dumaguete, Philippines",PH,2026-12-22,3,https://www.aviasales.com/search/IAD2212DGT1?marker=741311
+933,1513,USD,LAX,SKX,"Saransk, Russia",RU,2026-12-20,4,https://www.aviasales.com/search/LAX2012SKX1?marker=741311
+934,1542,USD,ORD,GDX,"Magadan, Russia",RU,2026-12-17,4,https://www.aviasales.com/search/ORD1712GDX1?marker=741311
+935,1552,USD,LAX,HAQ,"Hanimaadhoo, Maldives",MV,2026-12-12,3,https://www.aviasales.com/search/LAX1212HAQ1?marker=741311
+936,1599,USD,SLC,PNI,"Pohnpei, Micronesia",FM,2026-12-26,2,https://www.aviasales.com/search/SLC2612PNI1?marker=741311
+937,1621,USD,JFK,LPQ,"Luang Prabang, Laos",LA,2026-12-22,3,https://www.aviasales.com/search/JFK2212LPQ1?marker=741311
+938,1678,USD,JFK,NJF,"Al-Najaf, Iraq",IQ,2026-12-17,3,https://www.aviasales.com/search/JFK1712NJF1?marker=741311
+939,1766,USD,BOS,BRN,"Bern, Switzerland",CH,2026-12-24,1,https://www.aviasales.com/search/BOS2412BRN1?marker=741311
+940,1924,USD,JFK,POL,"Pemba, Mozambique",MZ,2026-12-20,2,https://www.aviasales.com/search/JFK2012POL1?marker=741311
+941,1932,USD,IAD,CKY,"Conakry, Guinea",GN,2026-12-19,2,https://www.aviasales.com/search/IAD1912CKY1?marker=741311
+942,1951,USD,JFK,NNM,"Naryan-Mar, Russia",RU,2026-12-24,3,https://www.aviasales.com/search/JFK2412NNM1?marker=741311
+943,1971,USD,PHL,BPA,"Borongan, Philippines",PH,2026-12-21,3,https://www.aviasales.com/search/PHL2112BPA1?marker=741311
+944,2526,USD,JFK,TBW,"Tambov, Russia",RU,2026-12-24,2,https://www.aviasales.com/search/JFK2412TBW1?marker=741311
+945,6740,USD,TPA,DHN,"Dothan, United States",US,2026-12-21,4,https://www.aviasales.com/search/TPA2112DHN1?marker=741311
